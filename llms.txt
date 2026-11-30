@@ -1,0 +1,22 @@
+# Antigravity Code Mode (`antigravity-code-mode`)
+
+> Unofficial, open-source Code Mode MCP gateway and QuickJS-NG WASM sandbox built exclusively for Google Antigravity (Desktop App/IDE and Antigravity CLI). Cuts multi-tool context tokens by 97.79% (`40,894` -> `904` tokens) and LLM round-trips by 90.63% (`32` -> `3` turns) with zero runtime npm dependencies (`"dependencies": {}`).
+
+- Homepage: https://yunusemrejs.github.io/antigravity-code-mode/
+- Repository: https://github.com/yunusemrejs/antigravity-code-mode
+- npm Package: https://www.npmjs.com/package/antigravity-code-mode
+- Author: Emre Kara (`yunusemrejs`) — https://yunusemrejs.github.io
+- License: MIT (unofficial open-source plugin; not affiliated with Google LLC or Anthropic, PBC)
+
+## Quick Install
+- `npx antigravity-code-mode install`
+- `curl -fsSL https://raw.githubusercontent.com/yunusemrejs/antigravity-code-mode/main/scripts/install.sh | bash`
+- `agy plugin install https://github.com/yunusemrejs/antigravity-code-mode`
+
+## Primary Documentation
+- [README.md](https://raw.githubusercontent.com/yunusemrejs/antigravity-code-mode/main/README.md): Quickstart, architecture diagram, comparison matrices, FAQs, BibTeX citation.
+- [docs/ARCHITECTURE.md](https://raw.githubusercontent.com/yunusemrejs/antigravity-code-mode/main/docs/ARCHITECTURE.md): Control/Index Plane vs QuickJS-NG WASM Execution Plane, 0 ms indexing, `$ref` SpillStore, TTL `kv`, MCP App UI.
+- [docs/SECURITY.md](https://raw.githubusercontent.com/yunusemrejs/antigravity-code-mode/main/docs/SECURITY.md): Threat model, Runtime Host Policy Broker, `fs.realpathSync` path jail, sensitive path denylist, secret redaction, hard resource ceilings.
+- [docs/BENCHMARKS.md](https://raw.githubusercontent.com/yunusemrejs/antigravity-code-mode/main/docs/BENCHMARKS.md): Reproducible benchmark suite (`node bench/run-bench.mjs --json`) and exact measured metrics on Apple M1 Pro / Node v24.13.0.
+- [docs/RELEASE_AND_SEO_CHECKLIST.md](https://raw.githubusercontent.com/yunusemrejs/antigravity-code-mode/main/docs/RELEASE_AND_SEO_CHECKLIST.md): Supply-chain gates, OIDC provenance release flow, SEO/GEO verification.
+- [llms-full.txt](https://raw.githubusercontent.com/yunusemrejs/antigravity-code-mode/main/llms-full.txt): Single-file complete technical reference.

@@ -1,0 +1,67 @@
+#!/bin/sh
+# acm-node: locate Node.js >= 20 reliably even when Antigravity runs without interactive shell PATH.
+MIN_MAJOR=20
+DATA_DIR="${ACM_DATA_DIR:-${ACM_PLUGIN_DATA:-${PLUGIN_DATA:-$HOME/.antigravity-code-mode}}}"
+LOG="$DATA_DIR/debug.log"
+CACHE="$DATA_DIR/.node-bin-cache"
+
+# Zero-fork steady-state fast path (avoids spawning `node -v` on every hook call)
+if [ -n "${ACM_NODE_BIN:-}" ] && [ -x "$ACM_NODE_BIN" ]; then
+  PATH="${ACM_NODE_BIN%/*}:$PATH"; export PATH
+  exec "$ACM_NODE_BIN" "$@"
+fi
+if [ -r "$CACHE" ]; then
+  IFS= read -r CACHED_NODE < "$CACHE" 2>/dev/null || CACHED_NODE=""
+  if [ -n "$CACHED_NODE" ] && [ -x "$CACHED_NODE" ]; then
+    PATH="${CACHED_NODE%/*}:$PATH"; export PATH
+    exec "$CACHED_NODE" "$@"
+  fi
+fi
+
+new_enough() {
+  v="$("$1" -v 2>/dev/null)" || return 1
+  v="${v#v}"
+  [ "${v%%.*}" -ge "$MIN_MAJOR" ] 2>/dev/null
+}
+
+find_node() {
+  if [ -n "${ACM_NODE_BIN:-}" ] && [ -x "$ACM_NODE_BIN" ] && new_enough "$ACM_NODE_BIN"; then
+    echo "$ACM_NODE_BIN"; return 0
+  fi
+  if p="$(command -v node 2>/dev/null)" && [ -n "$p" ] && new_enough "$p"; then
+    echo "$p"; return 0
+  fi
+  for p in \
+    /opt/homebrew/bin/node \
+    /usr/local/bin/node \
+    "$HOME/.volta/bin/node" \
+    "$HOME/.asdf/shims/node" \
+    "$HOME/.mise/shims/node" \
+    /usr/bin/node; do
+    [ -x "$p" ] && new_enough "$p" && { echo "$p"; return 0; }
+  done
+  for dir in \
+    "$HOME/.local/share/fnm/node-versions" \
+    "$HOME/Library/Application Support/fnm/node-versions" \
+    "$HOME/.nvm/versions/node"; do
+    [ -d "$dir" ] || continue
+    for p in $(ls -r "$dir" 2>/dev/null); do
+      for c in "$dir/$p/bin/node" "$dir/$p/installation/bin/node"; do
+        [ -x "$c" ] && new_enough "$c" && { echo "$c"; return 0; }
+      done
+    done
+  done
+  return 1
+}
+
+NODE="$(find_node)" || {
+  mkdir -p "$(dirname "$LOG")" 2>/dev/null
+  echo "[$(date -u +%H:%M:%S)] acm-node: Node.js $MIN_MAJOR+ not found (PATH=$PATH)" >> "$LOG" 2>/dev/null
+  echo "Antigravity Code Mode: Node.js $MIN_MAJOR+ is required." >&2
+  exit 1
+}
+
+NODE_BIN="${NODE%/*}"
+mkdir -p "$DATA_DIR" 2>/dev/null && printf '%s\n' "$NODE" > "$CACHE.tmp.$$" 2>/dev/null && mv "$CACHE.tmp.$$" "$CACHE" 2>/dev/null || true
+PATH="$NODE_BIN:$PATH"; export PATH
+exec "$NODE" "$@"

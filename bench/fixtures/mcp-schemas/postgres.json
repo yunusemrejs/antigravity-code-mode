@@ -1,0 +1,141 @@
+{
+  "server": "postgres",
+  "description": "PostgreSQL schema inspection, read-only SQL analytics, index advisor, and migration verification MCP server",
+  "tools": [
+    {
+      "name": "list_schemas",
+      "description": "List non-system schemas in the connected PostgreSQL database.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "include_sizes": { "type": "boolean", "description": "Include total disk usage per schema" }
+        }
+      }
+    },
+    {
+      "name": "list_tables",
+      "description": "List tables and materialized views inside a schema with row estimates.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "schema": { "type": "string", "description": "Target schema name (default public)" },
+          "include_views": { "type": "boolean", "description": "Include regular and materialized views" }
+        }
+      }
+    },
+    {
+      "name": "describe_table",
+      "description": "Inspect columns, data types, constraints, foreign keys, and indexes for a table.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "schema": { "type": "string", "description": "Schema name" },
+          "table": { "type": "string", "description": "Table name" }
+        },
+        "required": ["table"]
+      }
+    },
+    {
+      "name": "query_readonly",
+      "description": "Execute a parameterized read-only SELECT query inside a READ ONLY transaction.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "sql": { "type": "string", "description": "SELECT statement with $1..$n parameter placeholders" },
+          "params": { "type": "array", "items": { "type": "string" }, "description": "Positional query parameters" },
+          "max_rows": { "type": "number", "description": "Maximum rows to return (default 100)" },
+          "timeout_ms": { "type": "number", "description": "Statement timeout in milliseconds" }
+        },
+        "required": ["sql"]
+      }
+    },
+    {
+      "name": "explain_query",
+      "description": "Run EXPLAIN (FORMAT JSON) to inspect query plans, sequential scans, and estimated cost.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "sql": { "type": "string", "description": "SQL query to analyze" },
+          "analyze": { "type": "boolean", "description": "Execute inside a rolled-back transaction for actual timings" },
+          "buffers": { "type": "boolean", "description": "Include shared buffer hit/read statistics" }
+        },
+        "required": ["sql"]
+      }
+    },
+    {
+      "name": "get_slow_queries",
+      "description": "Return top slow statements from pg_stat_statements sorted by mean or total execution time.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "sort_by": { "type": "string", "enum": ["total_exec_time", "mean_exec_time", "calls"], "description": "Sort metric" },
+          "limit": { "type": "number", "description": "Number of statements to return" }
+        }
+      }
+    },
+    {
+      "name": "list_indexes",
+      "description": "List indexes, scan counts, and unused index candidates for a schema or table.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "schema": { "type": "string", "description": "Schema name" },
+          "table": { "type": "string", "description": "Optional table filter" },
+          "unused_only": { "type": "boolean", "description": "Only return indexes with idx_scan = 0" }
+        }
+      }
+    },
+    {
+      "name": "inspect_locks",
+      "description": "Inspect active pg_locks and blocking PID chains.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "blocked_only": { "type": "boolean", "description": "Return only blocked queries and their blockers" }
+        }
+      }
+    },
+    {
+      "name": "get_table_bloat",
+      "description": "Estimate dead tuple ratio and autovacuum lag across tables.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "schema": { "type": "string", "description": "Schema filter" },
+          "min_dead_pct": { "type": "number", "description": "Minimum dead tuple percentage threshold" }
+        }
+      }
+    },
+    {
+      "name": "check_replication_lag",
+      "description": "Check streaming replication replay lag across read replicas.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "unit": { "type": "string", "enum": ["bytes", "ms"], "description": "Lag reporting unit" }
+        }
+      }
+    },
+    {
+      "name": "list_migrations",
+      "description": "List applied schema migration versions and checksums.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "table": { "type": "string", "description": "Migration tracking table name" },
+          "limit": { "type": "number", "description": "Most recent migrations to return" }
+        }
+      }
+    },
+    {
+      "name": "get_connection_stats",
+      "description": "Summarize active, idle, and idle-in-transaction connections by application name.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "group_by": { "type": "string", "enum": ["state", "application_name", "usename"], "description": "Grouping dimension" }
+        }
+      }
+    }
+  ]
+}

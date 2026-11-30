@@ -1,0 +1,1125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Antigravity Code Mode — QuickJS-NG WASM Sandbox &amp; 0ms BM25 MCP Gateway</title>
+  <meta name="description" content="Unofficial open-source Code Mode plugin for Antigravity Desktop IDE &amp; CLI. QuickJS-NG WASM sandbox (1.61 ms warm p50), 0ms BM25 .d.ts MCP gateway, Runtime Host Policy Broker, and live aux_pane Inspector cutting multi-tool context tokens by 97.79%." />
+  <meta name="author" content="Emre Kara (yunusemrejs)" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#090B10" />
+
+  <link rel="canonical" href="https://yunusemrejs.github.io/antigravity-code-mode/" />
+  <link rel="alternate" type="text/markdown" href="https://yunusemrejs.github.io/antigravity-code-mode/llms.txt" title="LLM Documentation Index (llms.txt)" />
+
+  <!-- OpenGraph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Antigravity Code Mode" />
+  <meta property="og:url" content="https://yunusemrejs.github.io/antigravity-code-mode/" />
+  <meta property="og:title" content="Antigravity Code Mode — QuickJS-NG WASM Sandbox &amp; 0ms BM25 MCP Gateway" />
+  <meta property="og:description" content="Cut Antigravity multi-tool MCP context tokens by 97.79% (40,894 → 904) and round-trips by 90.63% with a zero-dependency QuickJS-NG WASM sandbox and Runtime Host Policy Broker." />
+  <meta property="og:image" content="https://yunusemrejs.github.io/antigravity-code-mode/assets/social-preview.png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta property="og:image:alt" content="Antigravity Code Mode dark-obsidian preview showing 97.8% context token savings and QuickJS-NG WASM sandbox isolation" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Antigravity Code Mode — QuickJS-NG WASM Sandbox &amp; BM25 MCP Gateway" />
+  <meta name="twitter:description" content="Zero-dependency QuickJS-NG WASM sandbox + 0ms BM25 .d.ts MCP gateway for Antigravity Desktop IDE &amp; CLI. 97.79% token reduction, 1.61 ms warm p50." />
+  <meta name="twitter:image" content="https://yunusemrejs.github.io/antigravity-code-mode/assets/social-preview.png" />
+
+  <!-- Structured Data (@graph JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://yunusemrejs.github.io/#person",
+        "name": "Emre Kara",
+        "alternateName": "yunusemrejs",
+        "url": "https://yunusemrejs.github.io",
+        "sameAs": [
+          "https://yunusemrejs.github.io",
+          "https://github.com/yunusemrejs"
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://yunusemrejs.github.io/antigravity-code-mode/#app",
+        "name": "Antigravity Code Mode",
+        "alternateName": "antigravity-code-mode",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "macOS, Linux, Windows",
+        "softwareVersion": "1.0.0",
+        "url": "https://yunusemrejs.github.io/antigravity-code-mode/",
+        "downloadUrl": "https://www.npmjs.com/package/antigravity-code-mode",
+        "installUrl": "https://www.npmjs.com/package/antigravity-code-mode",
+        "license": "https://opensource.org/licenses/MIT",
+        "description": "Unofficial open-source Code Mode MCP gateway and QuickJS-NG WebAssembly sandbox plugin exclusively for Antigravity Desktop IDE and CLI.",
+        "author": { "@id": "https://yunusemrejs.github.io/#person" },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "QuickJS-NG WASM linear-memory sandbox in worker_threads (1.61 ms warm p50)",
+          "0ms BM25 + fuzzy compact .d.ts indexer over pre-cached Antigravity MCP schemas",
+          "Runtime Host Policy Broker with fs.realpathSync path jail and secret scrubbing",
+          "Automatic off-context $ref SpillStore and cross-turn TTL kv store",
+          "Live aux_pane MCP App Inspector via @modelcontextprotocol/ext-apps",
+          "Zero runtime npm dependencies (dependencies: {})"
+        ]
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "@id": "https://yunusemrejs.github.io/antigravity-code-mode/#source",
+        "name": "antigravity-code-mode",
+        "codeRepository": "https://github.com/yunusemrejs/antigravity-code-mode",
+        "programmingLanguage": ["JavaScript", "TypeScript", "WebAssembly"],
+        "runtimePlatform": "Node.js >= 20.0.0",
+        "license": "https://opensource.org/licenses/MIT",
+        "version": "1.0.0",
+        "author": { "@id": "https://yunusemrejs.github.io/#person" }
+      },
+      {
+        "@type": "HowTo",
+        "@id": "https://yunusemrejs.github.io/antigravity-code-mode/#howto",
+        "name": "Install Antigravity Code Mode in 30 Seconds",
+        "description": "Install the zero-dependency QuickJS-NG WASM Code Mode plugin into Antigravity Desktop IDE and CLI.",
+        "totalTime": "PT30S",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Install the plugin via npx",
+            "text": "Run `npx antigravity-code-mode install` in your terminal to copy prebundled runtime artifacts to ~/.gemini/config/plugins/antigravity-code-mode and trigger live RefreshMcpServers."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Verify sandbox and manifest health",
+            "text": "Run `acm doctor` to verify Node.js >=20, QuickJS-NG WASM execution, plugin manifest allowlist parity, and path-jail policy checks."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Run multi-tool workflows in Code Mode",
+            "text": "Antigravity agents automatically discover tools via cm_search and orchestrate multi-file workspace and MCP calls off-context via cm_execute."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://yunusemrejs.github.io/antigravity-code-mode/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How is Antigravity Code Mode different from CLAUDE_CODE_EXPERIMENTAL_CODE_MODE?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "CLAUDE_CODE_EXPERIMENTAL_CODE_MODE runs in the host process behind a static pre-classifier and is limited to the interactive Claude Code CLI on direct Anthropic endpoints. Antigravity Code Mode runs in Antigravity Desktop IDE and CLI across any configured model, isolates code inside QuickJS-NG WASM linear memory, enforces a Runtime Host Policy Broker on resolved arguments, adds cross-turn TTL kv and $ref spill handles, and includes a live aux_pane Inspector."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Antigravity Code Mode require node-gyp, Docker, Python, or Deno?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. All runtime artifacts including quickjs.wasm, @modelcontextprotocol/sdk, @modelcontextprotocol/ext-apps, and sucrase are prebundled with zero runtime npm dependencies. Only Node.js >= 20 is required."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are API keys, .env files, and OAuth tokens protected from LLM-generated code?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "process.env and upstream MCP credentials never enter the QuickJS-NG WASM sandbox, sensitive-paths.mjs blocks .env, ~/.ssh, ~/.aws, *.pem, *.key, auth*, and devices.json even in readwrite mode, and redactSecrets() masks Bearer tokens, JWTs, API keys, and ANTIGRAVITY_CSRF_TOKEN from all outputs and $ref spills."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When should an agent NOT use Code Mode?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Avoid Code Mode for trivial 1-2 step actions like reading a single known file or running one quick command. Native Antigravity tools are faster for simple lookups; use Code Mode for 3+ step orchestrations, multi-file scans, Promise.all fan-outs, and large-payload filtering."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does 0ms MCP tool indexing work without spawning every upstream server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Antigravity caches lazy MCP tool JSON schemas at ~/.gemini/antigravity/mcp/<server>/<tool>.json. Antigravity Code Mode reads those schemas directly into an in-memory BM25 index in under 1 ms (0.53 ms for 60 tools) and connects to upstream Stdio or Streamable HTTP servers lazily on first cm_execute call."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are infinite loops and memory exhaustion contained?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every script executes inside a QuickJS-NG WASM worker_threads isolate with a 64 MB default (256 MB ceiling) linear memory limit, 256 KB stack limit, 25-call default tool budget, and wall-clock timeout that calls worker.terminate() and respawns a fresh warm worker."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #090b10;
+      --bg-elevated: #0f1420;
+      --bg-card: #121826;
+      --bg-code: #0b0f18;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --text: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --cyan: #38bdf8;
+      --emerald: #34d399;
+      --amber: #fbbf24;
+      --red: #f87171;
+      --violet: #a78bfa;
+      --radius: 14px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --font-mono: ui-monospace, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg); color: var(--text); }
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(ellipse 80% 45% at 75% 0%, rgba(56, 189, 248, 0.12), transparent 60%),
+        radial-gradient(ellipse 60% 40% at 15% 15%, rgba(52, 211, 153, 0.08), transparent 60%),
+        linear-gradient(rgba(30, 41, 59, 0.22) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(30, 41, 59, 0.22) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible {
+      outline: 2px solid var(--cyan);
+      outline-offset: 2px;
+    }
+
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+    /* Nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(12px);
+      background: rgba(9, 11, 16, 0.82);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      gap: 16px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      color: var(--text);
+      font-size: 1rem;
+      letter-spacing: -0.02em;
+    }
+    .brand:hover { text-decoration: none; }
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--cyan), var(--emerald));
+      box-shadow: 0 0 12px rgba(56, 189, 248, 0.65);
+    }
+    nav { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+    nav a { color: var(--text-secondary); font-size: 0.9rem; font-weight: 500; }
+    nav a:hover { color: var(--text); text-decoration: none; }
+    .nav-cta {
+      padding: 7px 14px;
+      border-radius: 8px;
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      color: var(--cyan);
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    /* Hero */
+    .hero { padding: 64px 0 48px; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: #0f172a;
+      border: 1px solid #1e3a5f;
+      color: #93c5fd;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .eyebrow .pulse {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--emerald);
+    }
+    h1 {
+      margin: 20px 0 16px;
+      font-size: clamp(2.35rem, 5.2vw, 3.85rem);
+      line-height: 1.08;
+      letter-spacing: -0.035em;
+      font-weight: 850;
+      max-width: 860px;
+    }
+    .gradient-text {
+      background: linear-gradient(95deg, var(--cyan) 0%, var(--emerald) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero-lead {
+      font-size: clamp(1.05rem, 1.8vw, 1.24rem);
+      color: var(--text-secondary);
+      max-width: 740px;
+      margin: 0 0 28px;
+    }
+    .install-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: stretch;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .install-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--bg-code);
+      border: 1px solid var(--border-strong);
+      border-left: 4px solid var(--cyan);
+      border-radius: 10px;
+      padding: 12px 14px 12px 18px;
+      font-family: var(--font-mono);
+      font-size: 0.96rem;
+      max-width: 100%;
+    }
+    .install-box .prompt { color: var(--emerald); font-weight: 700; user-select: none; }
+    .install-box code { color: var(--text); word-break: break-all; }
+    .copy-btn {
+      cursor: pointer;
+      border: 1px solid var(--border-strong);
+      background: #172033;
+      color: var(--text);
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 7px;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .copy-btn:hover { background: #1e293b; border-color: var(--cyan); }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 18px;
+      border-radius: 10px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    .btn-secondary:hover { border-color: var(--border-strong); text-decoration: none; }
+    .notice-line {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin: 0 0 32px;
+    }
+
+    .hero-visual {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      margin-bottom: 28px;
+    }
+    .hero-visual img { display: block; width: 100%; height: auto; }
+
+    /* Stat strip */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+    }
+    .stat-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+    }
+    .stat-value {
+      font-size: 1.9rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: var(--emerald);
+      font-family: var(--font-mono);
+    }
+    .stat-value.cyan { color: var(--cyan); }
+    .stat-label { font-size: 0.88rem; color: var(--text); font-weight: 600; margin-top: 2px; }
+    .stat-sub { font-size: 0.78rem; color: var(--text-muted); font-family: var(--font-mono); margin-top: 4px; }
+
+    /* Sections */
+    section { padding: 56px 0; border-top: 1px solid rgba(30, 41, 59, 0.7); }
+    .section-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--cyan);
+      margin-bottom: 8px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: clamp(1.65rem, 3vw, 2.25rem);
+      letter-spacing: -0.025em;
+      line-height: 1.18;
+    }
+    .section-desc { color: var(--text-muted); max-width: 720px; margin: 0 0 28px; }
+
+    /* Calculator */
+    .calc-shell {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 24px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+    @media (max-width: 820px) {
+      .calc-shell { grid-template-columns: 1fr; }
+    }
+    .slider-group { margin-bottom: 20px; }
+    .slider-group:last-child { margin-bottom: 0; }
+    .slider-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 6px;
+      font-size: 0.9rem;
+    }
+    .slider-head label { color: var(--text-secondary); font-weight: 600; }
+    .slider-val {
+      font-family: var(--font-mono);
+      font-weight: 700;
+      color: var(--cyan);
+      background: rgba(56, 189, 248, 0.12);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+    }
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--cyan);
+      cursor: pointer;
+    }
+    .calc-results {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: var(--bg-code);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+    }
+    .calc-hero-pct {
+      font-family: var(--font-mono);
+      font-size: 2.75rem;
+      font-weight: 850;
+      line-height: 1;
+      color: var(--emerald);
+    }
+    .calc-hero-sub { color: var(--text-muted); font-size: 0.88rem; margin: 6px 0 18px; }
+    .bar-row { margin-bottom: 14px; }
+    .bar-meta {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      margin-bottom: 5px;
+      color: var(--text-secondary);
+    }
+    .bar-track {
+      height: 14px;
+      background: #1e293b;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    .bar-fill-naive { height: 100%; width: 100%; background: rgba(248, 113, 113, 0.8); border-radius: 6px; }
+    .bar-fill-cm {
+      height: 100%;
+      background: linear-gradient(90deg, var(--cyan), var(--emerald));
+      border-radius: 6px;
+      transition: width 0.2s ease;
+    }
+    .calc-metrics-mini {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+    .mini-box .mini-num { font-family: var(--font-mono); font-weight: 700; font-size: 1rem; color: var(--text); }
+    .mini-box .mini-lbl { font-size: 0.74rem; color: var(--text-muted); }
+
+    /* Cards & Grids */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 1.05rem; letter-spacing: -0.01em; }
+    .card p { margin: 0; color: var(--text-muted); font-size: 0.9rem; }
+    .tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--cyan);
+    }
+    .tag.emerald { background: rgba(52, 211, 153, 0.12); color: var(--emerald); }
+    .tag.amber { background: rgba(251, 191, 36, 0.12); color: var(--amber); }
+    .tag.violet { background: rgba(167, 139, 250, 0.12); color: var(--violet); }
+
+    /* Architecture flow */
+    .arch-flow {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    @media (max-width: 860px) {
+      .arch-flow { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 520px) {
+      .arch-flow { grid-template-columns: 1fr; }
+    }
+    .arch-step {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--cyan);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .arch-step.emerald { border-top-color: var(--emerald); }
+    .arch-step.violet { border-top-color: var(--violet); }
+    .arch-step.amber { border-top-color: var(--amber); }
+    .arch-step .step-num { font-family: var(--font-mono); font-size: 0.74rem; color: var(--text-muted); }
+    .arch-step h3 { margin: 4px 0 6px; font-size: 0.98rem; }
+    .arch-step p { margin: 0; font-size: 0.85rem; color: var(--text-muted); }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--bg-card);
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    th, td {
+      padding: 13px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: var(--bg-elevated);
+      color: var(--text);
+      font-weight: 700;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    tr:last-child td { border-bottom: none; }
+    td code {
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      background: rgba(148, 163, 184, 0.12);
+      padding: 2px 6px;
+      border-radius: 5px;
+      color: var(--text);
+    }
+    .hl-good { color: var(--emerald); font-weight: 700; font-family: var(--font-mono); }
+
+    /* FAQ */
+    .faq-list { display: grid; gap: 12px; }
+    details {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--text);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    summary::after { content: "+"; font-family: var(--font-mono); color: var(--cyan); font-size: 1.2rem; }
+    details[open] summary::after { content: "−"; }
+    details p { margin: 12px 0 0; color: var(--text-secondary); font-size: 0.92rem; }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 36px 0 48px;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+      align-items: center;
+    }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 16px; font-family: var(--font-mono); font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>antigravity-code-mode</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#calculator">Calculator</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#security">Security</a>
+        <a href="#benchmarks">Benchmarks</a>
+        <a href="#comparison">Compare</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" href="https://github.com/yunusemrejs/antigravity-code-mode">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" style="border-top: none;">
+      <div class="container">
+        <span class="eyebrow"><span class="pulse" aria-hidden="true"></span> Antigravity Desktop IDE &amp; CLI • Zero Runtime Deps • MIT</span>
+        <h1>Programmatic <span class="gradient-text">Code Mode</span> for Antigravity.</h1>
+        <p class="hero-lead">
+          Replace raw MCP schema bloat and 20-turn tool chains with <strong>4 fixed tools (~316 tokens)</strong>,
+          a <strong>QuickJS-NG WebAssembly sandbox</strong> (<code>1.61 ms</code> warm p50), a <strong>0 ms BM25 <code>.d.ts</code> indexer</strong>,
+          a <strong>Runtime Host Policy Broker</strong>, and a live <strong><code>aux_pane</code> MCP App Inspector</strong>.
+        </p>
+
+        <div class="install-row">
+          <div class="install-box">
+            <span class="prompt" aria-hidden="true">$</span>
+            <code id="install-cmd">npx antigravity-code-mode install</code>
+            <button type="button" class="copy-btn" id="copy-btn" aria-label="Copy install command">Copy</button>
+          </div>
+          <a class="btn-secondary" href="https://www.npmjs.com/package/antigravity-code-mode">npm Package</a>
+          <a class="btn-secondary" href="#calculator">Estimate Savings</a>
+        </div>
+        <p class="notice-line">
+          Unofficial open-source plugin; not affiliated with Google LLC or Anthropic, PBC. Requires Node.js &gt;= 20. Zero <code>node-gyp</code>, zero Docker, zero runtime <code>node_modules</code>.
+        </p>
+
+        <div class="hero-visual">
+          <img src="./assets/social-preview.svg" width="1280" height="640" alt="Antigravity Code Mode architectural overview showing 97.8% context token savings from 40,894 to 904 tokens inside a QuickJS-NG WASM sandbox" />
+        </div>
+
+        <div class="stats-grid" aria-label="Measured benchmark highlights">
+          <div class="stat-card">
+            <div class="stat-value">97.79%</div>
+            <div class="stat-label">Aggregate Token Reduction</div>
+            <div class="stat-sub">40,894 → 904 tokens measured</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value cyan">90.63%</div>
+            <div class="stat-label">Fewer LLM Round-Trips</div>
+            <div class="stat-sub">32 sequential turns → 3 turns</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">1.61 ms</div>
+            <div class="stat-label">WASM Warm Execution p50</div>
+            <div class="stat-sub">QuickJS-NG in worker_threads</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value cyan">0 deps</div>
+            <div class="stat-label">Zero Runtime Dependencies</div>
+            <div class="stat-sub">Prebundled dist/ + quickjs.wasm</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Token & Round-Trip Savings Calculator -->
+    <section id="calculator">
+      <div class="container">
+        <div class="section-kicker">Interactive Estimator</div>
+        <h2>Token &amp; Round-Trip Savings Calculator</h2>
+        <p class="section-desc">
+          Model your Antigravity workspace's connected MCP servers and multi-step tool workload. Estimates use the same deterministic <code>ceil(utf8_bytes / 4)</code> schema and payload scaling validated by <code>node bench/run-bench.mjs --json</code>.
+        </p>
+
+        <div class="calc-shell" role="region" aria-label="Token and Round-Trip Savings Calculator">
+          <div class="calc-controls">
+            <div class="slider-group">
+              <div class="slider-head">
+                <label for="sl-servers">Connected MCP Servers</label>
+                <span class="slider-val" id="val-servers">5 servers</span>
+              </div>
+              <input id="sl-servers" type="range" min="1" max="15" value="5" />
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-head">
+                <label for="sl-tools">Average Tools per Server</label>
+                <span class="slider-val" id="val-tools">12 tools</span>
+              </div>
+              <input id="sl-tools" type="range" min="4" max="30" value="12" />
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-head">
+                <label for="sl-steps">Multi-Tool Workflow Steps (Files / API Calls)</label>
+                <span class="slider-val" id="val-steps">18 steps</span>
+              </div>
+              <input id="sl-steps" type="range" min="3" max="30" value="18" />
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-head">
+                <label for="sl-payload">Intermediate Raw Payload Returned (KB)</label>
+                <span class="slider-val" id="val-payload">96 KB</span>
+              </div>
+              <input id="sl-payload" type="range" min="4" max="256" step="4" value="96" />
+            </div>
+          </div>
+
+          <div class="calc-results" aria-live="polite">
+            <div>
+              <div class="calc-hero-pct" id="out-pct">97.2%</div>
+              <div class="calc-hero-sub" id="out-saved-text">36,240 context tokens saved per workflow run</div>
+
+              <div class="bar-row">
+                <div class="bar-meta">
+                  <span>Naive MCP + Multi-Turn</span>
+                  <span id="out-naive">37,260 tok • 20 turns</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill-naive"></div></div>
+              </div>
+
+              <div class="bar-row">
+                <div class="bar-meta">
+                  <span>Antigravity Code Mode</span>
+                  <span id="out-cm" style="color: var(--emerald); font-weight: 700;">1,020 tok • 2 turns</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill-cm" id="out-cm-bar" style="width: 3%;"></div></div>
+              </div>
+            </div>
+
+            <div class="calc-metrics-mini">
+              <div class="mini-box">
+                <div class="mini-num" id="out-total-tools">60</div>
+                <div class="mini-lbl">Indexed Tools</div>
+              </div>
+              <div class="mini-box">
+                <div class="mini-num" id="out-turns-cut">90.0%</div>
+                <div class="mini-lbl">Round-Trips Cut</div>
+              </div>
+              <div class="mini-box">
+                <div class="mini-num" id="out-cost-saved">$0.11</div>
+                <div class="mini-lbl">Est. Saved / Run*</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p style="font-size: 0.78rem; color: var(--text-muted); margin-top: 10px;">
+          *Illustrative input-token savings at $3.00 / 1M input tokens; actual savings depend on your Antigravity model pricing and prompt-cache hit rate.
+        </p>
+      </div>
+    </section>
+
+    <!-- Architecture -->
+    <section id="architecture">
+      <div class="container">
+        <div class="section-kicker">Two-Plane Architecture</div>
+        <h2>4 Tools on the Surface. QuickJS-NG WASM Underneath.</h2>
+        <p class="section-desc">
+          Control and indexing stay in the host Node.js gateway while untrusted agent code runs inside an ephemeral WebAssembly linear-memory context with zero Node globals.
+        </p>
+
+        <div class="arch-flow">
+          <div class="arch-step">
+            <div class="step-num">01 / DISCOVER</div>
+            <h3>0 ms BM25 + <code>.d.ts</code></h3>
+            <p>Reads Antigravity's pre-cached <code>~/.gemini/antigravity/mcp/</code> schemas at startup without spawning upstream servers. <code>cm_search</code> returns compact TypeScript signatures.</p>
+          </div>
+          <div class="arch-step emerald">
+            <div class="step-num">02 / EXECUTE</div>
+            <h3>QuickJS-NG WASM Pool</h3>
+            <p>Strips TypeScript and runs <code>workspace.*</code>, <code>mcp.*</code>, and <code>kv.*</code> asynchronously over <code>MessagePort</code> inside a warm <code>worker_threads</code> WASM isolate.</p>
+          </div>
+          <div class="arch-step amber">
+            <div class="step-num">03 / AUTHORIZE</div>
+            <h3>Runtime Policy Broker</h3>
+            <p>Checks every call <em>after</em> dynamic arguments resolve: <code>readonly</code> vs <code>readwrite</code>, <code>fs.realpathSync</code> jail, sensitive path denylist, budgets, and secret scrubbing.</p>
+          </div>
+          <div class="arch-step violet">
+            <div class="step-num">04 / DISTILL</div>
+            <h3><code>$ref</code> Spill &amp; Inspector</h3>
+            <p>Oversized results spill automatically to host <code>$ref:&lt;id&gt;</code> handles with safe <code>jqPath</code> slicing via <code>cm_inspect</code> and live telemetry in Antigravity's <code>aux_pane</code>.</p>
+          </div>
+        </div>
+
+        <div class="cards-grid">
+          <div class="card">
+            <span class="tag">cm_search</span>
+            <h3>BM25 + Fuzzy Tool Discovery</h3>
+            <p>Query upstream MCP servers, <code>workspace.*</code>, and <code>kv.*</code> in <code>0.78 ms</code> without dumping raw JSON Schema into context.</p>
+          </div>
+          <div class="card">
+            <span class="tag emerald">cm_execute</span>
+            <h3>Single-Turn TS/JS Orchestration</h3>
+            <p>Run loops, <code>Promise.all</code> fan-outs, and local JSON filtering off-context. Defaults safely to <code>mode: "readonly"</code>.</p>
+          </div>
+          <div class="card">
+            <span class="tag violet">cm_inspect</span>
+            <h3>Zero-Eval <code>$ref</code> Drill-Down</h3>
+            <p>Paginate or project spilled payloads with safe <code>jqPath</code> expressions (<code>$.records[0..4]</code>) or inspect run telemetry.</p>
+          </div>
+          <div class="card">
+            <span class="tag amber">cm_open_inspector</span>
+            <h3>Live <code>aux_pane</code> MCP App</h3>
+            <p>Single-file <code>@modelcontextprotocol/ext-apps</code> inspector displaying token savings, call DAG traces, BM25 search, and policy audit logs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Security -->
+    <section id="security">
+      <div class="container">
+        <div class="section-kicker">Defense-in-Depth</div>
+        <h2>Runtime Host Policy Broker &amp; WASM Isolation</h2>
+        <p class="section-desc">
+          Static permission classifiers are blind to dynamically constructed paths and commands. Antigravity Code Mode enforces every boundary at runtime on resolved arguments.
+        </p>
+
+        <div class="cards-grid">
+          <div class="card">
+            <span class="tag emerald">WASM Linear Memory</span>
+            <h3>Zero Node.js Globals</h3>
+            <p>No <code>process</code>, <code>require</code>, <code>fs</code>, <code>fetch</code>, or <code>Buffer</code> inside QuickJS-NG WASM. Enforces <code>64 MB</code> default (<code>256 MB</code> cap) memory and <code>256 KB</code> stack limits.</p>
+          </div>
+          <div class="card">
+            <span class="tag">Hard Preemption</span>
+            <h3>Infinite-Loop Termination</h3>
+            <p>Wall-clock <code>timeoutMs</code> (<code>60s</code> default, <code>600s</code> max) terminates runaway workers with <code>worker.terminate()</code> and respawns a clean warm slot.</p>
+          </div>
+          <div class="card">
+            <span class="tag amber">Path Jail</span>
+            <h3>Symlink &amp; Sensitive Path Guard</h3>
+            <p><code>fs.realpathSync</code> containment (plus ancestor checks for new files) blocks <code>../</code> and symlink escapes. Denies <code>.env*</code>, <code>~/.ssh</code>, <code>~/.aws</code>, <code>*.pem/*.key</code>, and <code>auth*</code> even in <code>readwrite</code>.</p>
+          </div>
+          <div class="card">
+            <span class="tag violet">Zero Secret Leakage</span>
+            <h3>Host-Only Credentials &amp; Redaction</h3>
+            <p>Upstream MCP auth headers stay on the host. Output scrubbing strips ANSI escapes and masks Bearer tokens, JWTs, <code>ghp_</code>/<code>sk-</code>/<code>npm_</code> keys, and <code>ANTIGRAVITY_CSRF_TOKEN</code>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benchmarks -->
+    <section id="benchmarks">
+      <div class="container">
+        <div class="section-kicker">Reproducible Measurements</div>
+        <h2>Real Benchmark Results</h2>
+        <p class="section-desc">
+          Measured with <code>node bench/run-bench.mjs --json</code> on Apple M1 Pro (<code>darwin/arm64</code>), Node.js <code>v24.13.0</code>, against <code>60</code> enterprise MCP schemas, <code>24</code> TypeScript files, and a <code>113 KB</code> 200-incident JSON payload.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Scenario</th>
+                <th>Naive Baseline</th>
+                <th>Antigravity Code Mode</th>
+                <th>Reduction</th>
+                <th>Measured Runtime</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>60-Tool MCP Schema Catalog</strong> (5 servers)</td>
+                <td><code>5,945</code> tok (<code>23,778 B</code>) · 2 turns</td>
+                <td><code>601</code> tok (<code>316</code> eager + <code>285</code> <code>.d.ts</code>) · 1 turn</td>
+                <td class="hl-good">89.89% tokens</td>
+                <td><code>0.53 ms</code> index · <code>0.78 ms</code> BM25</td>
+              </tr>
+              <tr>
+                <td><strong>24-File TypeScript Workspace Audit</strong></td>
+                <td><code>6,626</code> tok (<code>26,502 B</code>) · 26 turns</td>
+                <td><code>122</code> tok (<code>488 B</code>) · 1 turn</td>
+                <td class="hl-good">98.16% tokens · 96.15% turns</td>
+                <td><code>81.30 ms</code> WASM (20 FS calls)</td>
+              </tr>
+              <tr>
+                <td><strong>113 KB Incident API Filter (200 → 5 P0)</strong></td>
+                <td><code>28,323</code> tok (<code>113,290 B</code>) · 4 turns</td>
+                <td><code>181</code> tok (<code>721 B</code>) · 1 turn (<code>512</code> tok <code>$ref</code> spill)</td>
+                <td class="hl-good">99.36% tokens (98.19% spill)</td>
+                <td><code>143.05 ms</code> WASM</td>
+              </tr>
+              <tr>
+                <td><strong>Aggregate Total (3 Workloads)</strong></td>
+                <td><strong><code>40,894</code> tok · 32 turns</strong></td>
+                <td><strong><code>904</code> tok · 3 turns</strong></td>
+                <td class="hl-good">97.79% tokens · 90.63% turns</td>
+                <td><code>1.61 ms</code> warm p50 · <code>27.37 ms</code> cold</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Matrix -->
+    <section id="comparison">
+      <div class="container">
+        <div class="section-kicker">Architecture Comparison</div>
+        <h2>How It Compares</h2>
+        <p class="section-desc">
+          Designed specifically for Antigravity Desktop App/IDE and Antigravity CLI—closing the off-context execution and runtime policy gap without leaving the Antigravity ecosystem.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Dimension</th>
+                <th><code>CLAUDE_CODE_EXPERIMENTAL_CODE_MODE</code></th>
+                <th>Native Antigravity Lazy-MCP</th>
+                <th><code>antigravity-code-mode</code></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Client &amp; Model Scope</strong></td>
+                <td>Interactive Claude Code CLI + direct Anthropic API only</td>
+                <td>Antigravity Desktop IDE &amp; CLI</td>
+                <td><strong>Antigravity Desktop IDE &amp; CLI (all configured models)</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Tool Discovery</strong></td>
+                <td>On-demand <code>ToolSearch</code></td>
+                <td>Lazy name list + per-call disk <code>read_file</code> turn</td>
+                <td><strong>0 ms pre-cached BM25 + compact <code>.d.ts</code> (~316 eager tok)</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Sandbox &amp; Policy</strong></td>
+                <td>Host process; static pre-classifier blind to dynamic args</td>
+                <td>Host process</td>
+                <td><strong>QuickJS-NG WASM linear memory + Runtime Host Policy Broker</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Off-Context Data &amp; State</strong></td>
+                <td>Stateless per REPL invocation</td>
+                <td>Raw MCP payloads return into LLM context</td>
+                <td><strong>Off-context filtering + automatic <code>$ref</code> SpillStore + TTL <code>kv</code></strong></td>
+              </tr>
+              <tr>
+                <td><strong>Observability</strong></td>
+                <td>Terminal <code>Ctrl+O</code> raw text</td>
+                <td>Plain tool output logs</td>
+                <td><strong>Live <code>aux_pane</code> MCP App Inspector UI</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-kicker">Developer FAQ</div>
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-list">
+          <details open>
+            <summary>How is Antigravity Code Mode different from <code>CLAUDE_CODE_EXPERIMENTAL_CODE_MODE</code>?</summary>
+            <p>Claude Code's experimental flag runs inside the host process behind a static permission pre-classifier and is limited to interactive Claude Code CLI sessions on direct Anthropic endpoints. Antigravity Code Mode targets Antigravity Desktop IDE &amp; CLI across any configured model, isolates code inside QuickJS-NG WASM linear memory, authorizes every resolved call via a Runtime Host Policy Broker, supports cross-turn <code>kv</code> and <code>$ref</code> spill handles, and ships a live <code>aux_pane</code> Inspector.</p>
+          </details>
+          <details>
+            <summary>Does it require <code>node-gyp</code>, Docker, Python, or Deno?</summary>
+            <p>No. All runtime components—including <code>quickjs.wasm</code>, <code>@modelcontextprotocol/sdk</code>, <code>@modelcontextprotocol/ext-apps</code>, and <code>sucrase</code>—are prebundled into <code>dist/</code> and <code>ui/inspector.html</code> with <code>"dependencies": {}</code>. Only Node.js &gt;= 20 is needed.</p>
+          </details>
+          <details>
+            <summary>How are API keys, <code>.env</code> files, and OAuth tokens protected?</summary>
+            <p><code>process.env</code> and upstream MCP credentials never enter the WASM sandbox, <code>sensitive-paths.mjs</code> blocks <code>.env*</code>, <code>~/.ssh</code>, <code>~/.aws</code>, <code>*.pem/*.key</code>, <code>auth*</code>, and <code>devices.json</code> even in <code>readwrite</code> mode, and <code>redactSecrets()</code> scrubs Bearer tokens, JWTs, API keys, and <code>ANTIGRAVITY_CSRF_TOKEN</code> from every return value and <code>$ref</code> spill.</p>
+          </details>
+          <details>
+            <summary>When should the agent NOT use Code Mode?</summary>
+            <p>For simple 1–2 step actions (reading one known file or running a single short command), native Antigravity tools are faster and avoid TypeScript generation overhead. The bundled <code>rules/AGENTS.md</code> keeps trivial calls native and activates Code Mode for 3+ step orchestrations, multi-file audits, and large-payload filtering.</p>
+          </details>
+          <details>
+            <summary>How does 0 ms MCP tool indexing work without spawning every upstream server?</summary>
+            <p>Antigravity caches lazy MCP tool JSON schemas at <code>~/.gemini/antigravity/mcp/&lt;server&gt;/&lt;tool&gt;.json</code>. At startup, Antigravity Code Mode builds its BM25 index from those cached files in under 1 ms (<code>0.53 ms</code> for 60 tools) and connects to upstream Stdio or Streamable HTTP servers lazily on first <code>cm_execute</code> invocation.</p>
+          </details>
+          <details>
+            <summary>What prevents an infinite loop or memory bomb from hanging Antigravity?</summary>
+            <p>Each script runs in a <code>worker_threads</code> QuickJS-NG WASM isolate enforcing a <code>64 MB</code> default (<code>256 MB</code> max) linear memory cap, <code>256 KB</code> stack cap, <code>25</code>-call default tool budget, and wall-clock timeout that terminates the worker via <code>worker.terminate()</code> and respawns a clean replacement.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>Antigravity Code Mode</strong> v1.0.0 · MIT License · Built by <a href="https://yunusemrejs.github.io">Emre Kara (yunusemrejs)</a><br />
+        <span>Unofficial open-source plugin; not affiliated with Google LLC or Anthropic, PBC.</span>
+      </div>
+      <div class="footer-links">
+        <a href="./llms.txt">llms.txt</a>
+        <a href="https://raw.githubusercontent.com/yunusemrejs/antigravity-code-mode/main/llms-full.txt">llms-full.txt</a>
+        <a href="./sitemap.xml">sitemap.xml</a>
+        <a href="./robots.txt">robots.txt</a>
+        <a href="https://github.com/yunusemrejs/antigravity-code-mode">GitHub</a>
+        <a href="https://www.npmjs.com/package/antigravity-code-mode">npm</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const copyBtn = document.getElementById("copy-btn");
+      const cmdEl = document.getElementById("install-cmd");
+      if (copyBtn && cmdEl) {
+        copyBtn.addEventListener("click", async function () {
+          try {
+            await navigator.clipboard.writeText(cmdEl.textContent.trim());
+            copyBtn.textContent = "Copied!";
+            setTimeout(function () { copyBtn.textContent = "Copy"; }, 1800);
+          } catch {
+            copyBtn.textContent = "Select & Copy";
+          }
+        });
+      }
+
+      const slServers = document.getElementById("sl-servers");
+      const slTools = document.getElementById("sl-tools");
+      const slSteps = document.getElementById("sl-steps");
+      const slPayload = document.getElementById("sl-payload");
+
+      const valServers = document.getElementById("val-servers");
+      const valTools = document.getElementById("val-tools");
+      const valSteps = document.getElementById("val-steps");
+      const valPayload = document.getElementById("val-payload");
+
+      const outPct = document.getElementById("out-pct");
+      const outSavedText = document.getElementById("out-saved-text");
+      const outNaive = document.getElementById("out-naive");
+      const outCm = document.getElementById("out-cm");
+      const outCmBar = document.getElementById("out-cm-bar");
+      const outTotalTools = document.getElementById("out-total-tools");
+      const outTurnsCut = document.getElementById("out-turns-cut");
+      const outCostSaved = document.getElementById("out-cost-saved");
+
+      function updateCalc() {
+        const servers = Number(slServers.value);
+        const toolsPerServer = Number(slTools.value);
+        const steps = Number(slSteps.value);
+        const payloadKb = Number(slPayload.value);
+
+        const totalTools = servers * toolsPerServer;
+        // Calibrated to bench/run-bench.mjs: ~99 tok/tool schema, ~256 tok/KB payload, ~160 tok/turn scaffolding
+        const naiveSchemaTokens = Math.round(totalTools * 99);
+        const naivePayloadTokens = Math.round(payloadKb * 256);
+        const naiveStepTokens = Math.round(steps * 185);
+        const naiveTokens = naiveSchemaTokens + naivePayloadTokens + naiveStepTokens;
+        const naiveTurns = steps + 2;
+
+        // Code Mode: 316 eager tokens + ~285 compact .d.ts top-5 + distilled ~220-480 tok summary
+        const cmEagerTokens = 316;
+        const cmSearchDtsTokens = Math.min(480, Math.max(180, Math.round(servers * 45 + 60)));
+        const cmFilteredOutputTokens = Math.min(650, Math.max(140, Math.round(110 + payloadKb * 1.4 + steps * 4)));
+        const cmTokens = cmEagerTokens + cmSearchDtsTokens + cmFilteredOutputTokens;
+        const cmTurns = 2; // 1 cm_search + 1 cm_execute
+
+        const savedTokens = Math.max(0, naiveTokens - cmTokens);
+        const reductionPct = naiveTokens > 0 ? Math.min(99.9, (savedTokens / naiveTokens) * 100) : 0;
+        const turnsCutPct = naiveTurns > 0 ? ((naiveTurns - cmTurns) / naiveTurns) * 100 : 0;
+        const estCostSaved = (savedTokens / 1_000_000) * 3.0;
+
+        valServers.textContent = servers + (servers === 1 ? " server" : " servers");
+        valTools.textContent = toolsPerServer + " tools";
+        valSteps.textContent = steps + " steps";
+        valPayload.textContent = payloadKb + " KB";
+
+        outPct.textContent = reductionPct.toFixed(1) + "%";
+        outSavedText.textContent = savedTokens.toLocaleString() + " context tokens saved per workflow run";
+        outNaive.textContent = naiveTokens.toLocaleString() + " tok • " + naiveTurns + " turns";
+        outCm.textContent = cmTokens.toLocaleString() + " tok • " + cmTurns + " turns";
+        outCmBar.style.width = Math.max(2, Math.min(100, (cmTokens / Math.max(1, naiveTokens)) * 100)).toFixed(1) + "%";
+        outTotalTools.textContent = String(totalTools);
+        outTurnsCut.textContent = turnsCutPct.toFixed(1) + "%";
+        outCostSaved.textContent = "$" + estCostSaved.toFixed(2);
+      }
+
+      [slServers, slTools, slSteps, slPayload].forEach(function (el) {
+        if (el) el.addEventListener("input", updateCalc);
+      });
+      updateCalc();
+    })();
+  </script>
+</body>
+</html>

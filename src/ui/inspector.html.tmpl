@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Antigravity Code Mode Inspector</title>
+  <style>
+    :root {
+      --color-background-primary: #0b0f17;
+      --color-background-secondary: #121826;
+      --color-background-tertiary: #192234;
+      --color-text-primary: #e6edf7;
+      --color-text-secondary: #94a3b8;
+      --color-text-muted: #64748b;
+      --color-border-primary: rgba(148, 163, 184, 0.16);
+      --color-border-strong: rgba(148, 163, 184, 0.28);
+      --color-accent-primary: #38bdf8;
+      --color-accent-secondary: #818cf8;
+      --color-ok: #34d399;
+      --color-ok-bg: rgba(52, 211, 153, 0.12);
+      --color-warn: #fbbf24;
+      --color-warn-bg: rgba(251, 191, 36, 0.14);
+      --color-danger: #f87171;
+      --color-danger-bg: rgba(248, 113, 113, 0.14);
+      --color-code-bg: #080c14;
+      --font-sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 12px;
+    }
+
+    :root[data-theme="light"],
+    [data-theme="light"] {
+      --color-background-primary: #f8fafc;
+      --color-background-secondary: #ffffff;
+      --color-background-tertiary: #f1f5f9;
+      --color-text-primary: #0f172a;
+      --color-text-secondary: #475569;
+      --color-text-muted: #64748b;
+      --color-border-primary: rgba(15, 23, 42, 0.12);
+      --color-border-strong: rgba(15, 23, 42, 0.22);
+      --color-accent-primary: #0284c7;
+      --color-accent-secondary: #4f46e5;
+      --color-ok: #059669;
+      --color-ok-bg: rgba(5, 150, 105, 0.12);
+      --color-warn: #b45309;
+      --color-warn-bg: rgba(180, 83, 9, 0.12);
+      --color-danger: #dc2626;
+      --color-danger-bg: rgba(220, 38, 38, 0.12);
+      --color-code-bg: #f1f5f9;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--color-background-primary);
+      color: var(--color-text-primary);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .app-shell {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding: 12px;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding: 10px 12px;
+      background: var(--color-background-secondary);
+      border: 1px solid var(--color-border-primary);
+      border-radius: var(--radius-lg);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      min-width: 0;
+    }
+
+    .brand-icon {
+      width: 26px;
+      height: 26px;
+      flex-shrink: 0;
+      border-radius: 7px;
+      background: linear-gradient(135deg, #0b1220, #1e3a8a);
+      border: 1px solid var(--color-border-strong);
+      display: grid;
+      place-items: center;
+      color: #38bdf8;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .brand-title {
+      font-weight: 650;
+      font-size: 13.5px;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-sub {
+      color: var(--color-text-secondary);
+      font-size: 11.5px;
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      border: 1px solid var(--color-border-primary);
+      background: var(--color-background-tertiary);
+      color: var(--color-text-secondary);
+      white-space: nowrap;
+    }
+
+    .pill-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--color-warn);
+    }
+
+    .pill.live { color: var(--color-ok); border-color: rgba(52, 211, 153, 0.3); background: var(--color-ok-bg); }
+    .pill.live .pill-dot { background: var(--color-ok); }
+    .pill.preview { color: var(--color-warn); border-color: rgba(251, 191, 36, 0.3); background: var(--color-warn-bg); }
+
+    .btn {
+      appearance: none;
+      border: 1px solid var(--color-border-primary);
+      background: var(--color-background-tertiary);
+      color: var(--color-text-primary);
+      border-radius: var(--radius-sm);
+      padding: 5px 9px;
+      font-size: 11.5px;
+      font-weight: 550;
+      font-family: inherit;
+      cursor: pointer;
+      transition: border-color 0.12s ease, background 0.12s ease;
+    }
+
+    .btn:hover { border-color: var(--color-accent-primary); }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-primary {
+      background: var(--color-accent-primary);
+      color: #06101c;
+      border-color: transparent;
+      font-weight: 650;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+      gap: 10px;
+    }
+
+    .kpi-card {
+      background: var(--color-background-secondary);
+      border: 1px solid var(--color-border-primary);
+      border-radius: var(--radius-md);
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .kpi-label {
+      font-size: 11px;
+      color: var(--color-text-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .kpi-value-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .kpi-value {
+      font-size: 20px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.02em;
+    }
+
+    .kpi-badge {
+      font-size: 11px;
+      font-weight: 650;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: var(--color-ok-bg);
+      color: var(--color-ok);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .kpi-sub {
+      font-size: 11px;
+      color: var(--color-text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .meter-track {
+      height: 4px;
+      border-radius: 999px;
+      background: var(--color-background-tertiary);
+      overflow: hidden;
+      margin-top: 2px;
+    }
+
+    .meter-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--color-accent-primary), var(--color-ok));
+      border-radius: 999px;
+      width: 0%;
+      transition: width 0.25s ease;
+    }
+
+    .tabs {
+      display: flex;
+      gap: 6px;
+      border-bottom: 1px solid var(--color-border-primary);
+      padding-bottom: 6px;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      appearance: none;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--color-text-secondary);
+      border-radius: var(--radius-sm);
+      padding: 6px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .tab-btn.active {
+      background: var(--color-background-secondary);
+      color: var(--color-text-primary);
+      border-color: var(--color-border-strong);
+    }
+
+    .panel {
+      background: var(--color-background-secondary);
+      border: 1px solid var(--color-border-primary);
+      border-radius: var(--radius-lg);
+      padding: 12px;
+      display: none;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .panel.active { display: flex; }
+
+    .panel-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .panel-title {
+      font-weight: 650;
+      font-size: 13px;
+    }
+
+    .search-bar {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .input, .select {
+      background: var(--color-background-primary);
+      color: var(--color-text-primary);
+      border: 1px solid var(--color-border-strong);
+      border-radius: var(--radius-sm);
+      padding: 6px 9px;
+      font-size: 12.5px;
+      font-family: inherit;
+    }
+
+    .input { flex: 1; min-width: 170px; }
+
+    .run-card {
+      background: var(--color-background-primary);
+      border: 1px solid var(--color-border-primary);
+      border-radius: var(--radius-md);
+      padding: 9px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .run-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .mono { font-family: var(--font-mono); }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 10.5px;
+      font-weight: 650;
+      font-family: var(--font-mono);
+      border: 1px solid var(--color-border-primary);
+      background: var(--color-background-tertiary);
+      color: var(--color-text-secondary);
+    }
+
+    .tag.ok { color: var(--color-ok); background: var(--color-ok-bg); border-color: rgba(52, 211, 153, 0.25); }
+    .tag.deny, .tag.err { color: var(--color-danger); background: var(--color-danger-bg); border-color: rgba(248, 113, 113, 0.25); }
+    .tag.warn { color: var(--color-warn); background: var(--color-warn-bg); border-color: rgba(251, 191, 36, 0.25); }
+
+    .dag-list {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      padding-left: 10px;
+      border-left: 2px solid var(--color-border-strong);
+    }
+
+    .dag-node {
+      display: grid;
+      grid-template-columns: minmax(120px, 1fr) minmax(60px, 140px) auto auto;
+      align-items: center;
+      gap: 8px;
+      font-size: 11.5px;
+    }
+
+    .dag-bar-wrap {
+      height: 6px;
+      border-radius: 999px;
+      background: var(--color-background-tertiary);
+      overflow: hidden;
+    }
+
+    .dag-bar {
+      height: 100%;
+      border-radius: 999px;
+      background: var(--color-accent-primary);
+    }
+
+    .dag-bar.deny { background: var(--color-danger); }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--color-border-primary);
+      border-radius: var(--radius-md);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 7px 9px;
+      border-bottom: 1px solid var(--color-border-primary);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--color-background-tertiary);
+      color: var(--color-text-secondary);
+      font-weight: 600;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    .code-block {
+      margin: 0;
+      padding: 10px;
+      background: var(--color-code-bg);
+      border: 1px solid var(--color-border-primary);
+      border-radius: var(--radius-md);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      line-height: 1.5;
+      overflow-x: auto;
+      white-space: pre-wrap;
+      word-break: break-word;
+      max-height: 280px;
+    }
+
+    .match-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .match-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 7px 9px;
+      background: var(--color-background-primary);
+      border: 1px solid var(--color-border-primary);
+      border-radius: var(--radius-sm);
+    }
+
+    .empty-state {
+      padding: 18px 12px;
+      text-align: center;
+      color: var(--color-text-muted);
+      font-size: 12px;
+      border: 1px dashed var(--color-border-primary);
+      border-radius: var(--radius-md);
+    }
+
+    .status-banner {
+      font-size: 11.5px;
+      color: var(--color-text-secondary);
+      padding: 6px 10px;
+      border-radius: var(--radius-sm);
+      background: var(--color-background-tertiary);
+      border: 1px solid var(--color-border-primary);
+      display: none;
+    }
+
+    .status-banner.visible { display: block; }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">&lt;/&gt;</div>
+        <div>
+          <div class="brand-title">Code Mode Inspector</div>
+          <div class="brand-sub" id="subtitle">QuickJS-NG WASM Sandbox &amp; Policy Telemetry</div>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span class="pill preview" id="conn-pill"><span class="pill-dot"></span><span id="conn-text">Connecting...</span></span>
+        <button class="btn" id="btn-refresh" type="button">Refresh</button>
+        <button class="btn" id="btn-clear-spill" type="button">Clear $ref</button>
+        <button class="btn" id="btn-clear-kv" type="button">Clear KV</button>
+        <button class="btn" id="btn-theme" type="button" title="Toggle light/dark theme">Theme</button>
+      </div>
+    </header>
+
+    <div class="status-banner" id="status-banner" role="status"></div>
+
+    <section class="kpi-grid" aria-label="Token Savings Telemetry">
+      <article class="kpi-card">
+        <div class="kpi-label">Tokens Saved</div>
+        <div class="kpi-value-row">
+          <span class="kpi-value" id="kpi-saved">0</span>
+          <span class="kpi-badge" id="kpi-pct">0%</span>
+        </div>
+        <div class="meter-track"><div class="meter-fill" id="kpi-meter"></div></div>
+        <div class="kpi-sub" id="kpi-raw-vs-ret">0 returned vs 0 raw</div>
+      </article>
+
+      <article class="kpi-card">
+        <div class="kpi-label">Round-Trips Collapsed</div>
+        <div class="kpi-value-row">
+          <span class="kpi-value" id="kpi-roundtrips">0</span>
+          <span class="tag" id="kpi-runs-count">0 runs</span>
+        </div>
+        <div class="kpi-sub" id="kpi-calls-sub">0 tool calls executed</div>
+      </article>
+
+      <article class="kpi-card">
+        <div class="kpi-label">Warm Sandbox Latency</div>
+        <div class="kpi-value-row">
+          <span class="kpi-value" id="kpi-latency">0 ms</span>
+          <span class="tag ok" id="kpi-sandbox-state">WASM</span>
+        </div>
+        <div class="kpi-sub" id="kpi-store-sub">0 $ref spills · 0 kv keys</div>
+      </article>
+
+      <article class="kpi-card">
+        <div class="kpi-label">Indexed Surface</div>
+        <div class="kpi-value-row">
+          <span class="kpi-value" id="kpi-indexed">0</span>
+          <span class="tag" id="kpi-policy-denies">0 denies</span>
+        </div>
+        <div class="kpi-sub" id="kpi-servers-sub">0 upstream MCP servers</div>
+      </article>
+    </section>
+
+    <nav class="tabs" role="tablist" aria-label="Inspector Views">
+      <button class="tab-btn active" role="tab" aria-selected="true" data-tab="dag" type="button">Call DAG &amp; Runs</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="schema" type="button">BM25 Schema Explorer</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="policy" type="button">Policy Broker Audit</button>
+    </nav>
+
+    <section class="panel active" id="panel-dag" role="tabpanel">
+      <div class="panel-head">
+        <span class="panel-title">Execution Call DAG &amp; $ref Spill Timeline</span>
+        <span class="brand-sub" id="dag-meta">Newest runs first</span>
+      </div>
+      <div id="dag-container"></div>
+    </section>
+
+    <section class="panel" id="panel-schema" role="tabpanel">
+      <div class="panel-head">
+        <span class="panel-title">Interactive BM25 Schema Explorer (.d.ts)</span>
+        <span class="brand-sub" id="schema-meta">0 ms local index</span>
+      </div>
+      <form class="search-bar" id="search-form">
+        <input class="input" id="search-query" type="search" placeholder="Search tools, e.g. workspace glob, github issues, kv..." autocomplete="off" />
+        <select class="select" id="search-kind" aria-label="Tool namespace filter">
+          <option value="all">All kinds</option>
+          <option value="mcp">MCP</option>
+          <option value="workspace">Workspace</option>
+          <option value="kv">KV</option>
+        </select>
+        <button class="btn btn-primary" type="submit">Search</button>
+      </form>
+      <div class="match-list" id="schema-matches"></div>
+      <pre class="code-block" id="schema-dts">// Run a BM25 query to inspect compact .d.ts tool signatures.</pre>
+    </section>
+
+    <section class="panel" id="panel-policy" role="tabpanel">
+      <div class="panel-head">
+        <span class="panel-title">Policy Broker Audit Log</span>
+        <div class="topbar-actions">
+          <select class="select" id="policy-filter" aria-label="Filter policy decisions">
+            <option value="all">All decisions</option>
+            <option value="allow">Allowed only</option>
+            <option value="deny">Denied only</option>
+          </select>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Target</th>
+              <th>Mode</th>
+              <th>Decision</th>
+              <th>Reason</th>
+            </tr>
+          </thead>
+          <tbody id="policy-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+  <!-- __ACM_INLINE_SCRIPT__ -->
+</body>
+</html>

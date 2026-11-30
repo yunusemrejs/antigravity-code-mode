@@ -1,0 +1,68 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  publish:
+    name: Build, Verify & Publish to npm (OIDC Provenance)
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          registry-url: "https://registry.npmjs.org"
+          cache: npm
+
+      - name: Enforce exact tag == package.json == plugin.json == CITATION.cff version parity
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const tag = (process.env.GITHUB_REF_NAME || "").replace(/^v/, "");
+            const pkg = JSON.parse(fs.readFileSync("package.json", "utf8"));
+            const plugin = JSON.parse(fs.readFileSync("plugin.json", "utf8"));
+            const cff = fs.readFileSync("CITATION.cff", "utf8");
+            const cffMatch = cff.match(/^version:\s*["'\'']?([^\s"'\'']+)["'\'']?\s*$/m);
+            const cffVersion = cffMatch ? cffMatch[1] : "";
+            console.log({ tag, packageJson: pkg.version, pluginJson: plugin.version, citationCff: cffVersion });
+            if (!tag || tag !== pkg.version || tag !== plugin.version || tag !== cffVersion) {
+              console.error("Version parity check failed!");
+              process.exit(1);
+            }
+          '
+
+      - name: Install devDependencies
+        run: npm ci
+
+      - name: Build zero-dep runtime bundles
+        run: npm run build
+
+      - name: Run test suite
+        run: npm test
+
+      - name: Validate plugin manifests
+        run: npm run validate
+
+      - name: Verify npm pack contents
+        run: npm pack --dry-run
+
+      - name: Publish to npm with OIDC provenance
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: npm publish --provenance --access public
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true

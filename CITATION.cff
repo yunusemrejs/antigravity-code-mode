@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use antigravity-code-mode in research, benchmarks, or production engineering workflows, please cite it using this metadata."
+title: "Antigravity Code Mode: QuickJS-NG WASM Sandbox and 0ms BM25 MCP Gateway for Antigravity"
+type: software
+version: "1.0.0"
+date-released: "2026-11-30"
+license: MIT
+authors:
+  - family-names: Kara
+    given-names: Emre
+    alias: yunusemrejs
+    website: "https://yunusemrejs.github.io"
+repository-code: "https://github.com/yunusemrejs/antigravity-code-mode"
+url: "https://yunusemrejs.github.io/antigravity-code-mode/"
+abstract: >-
+  Unofficial open-source Code Mode plugin for Antigravity (Desktop App/IDE and CLI).
+  Combines a QuickJS-NG WebAssembly sandbox in worker_threads, a 0ms BM25 + fuzzy
+  compact .d.ts MCP schema indexer, a runtime host policy broker with realpath path jail
+  and secret redaction, automatic off-context $ref output spilling, and a live aux_pane
+  MCP App Inspector with zero runtime npm dependencies.
+keywords:
+  - antigravity
+  - code-mode
+  - model-context-protocol
+  - mcp
+  - quickjs-ng
+  - webassembly
+  - sandbox
+  - context-engineering
+  - token-optimization
+  - bm25

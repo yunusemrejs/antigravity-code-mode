@@ -1,0 +1,65 @@
+name: Deploy GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  validate-and-deploy:
+    name: Validate site/ & Deploy to GitHub Pages
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Validate site/ HTML, JSON-LD, robots.txt, sitemap.xml, llms.txt
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const html = fs.readFileSync("site/index.html", "utf8");
+            const re = /<script\b[^>]*type=["'\'']application\/ld\+json["'\''][^>]*>([\s\S]*?)<\/script>/gi;
+            let count = 0;
+            for (const m of html.matchAll(re)) {
+              JSON.parse(m[1].trim());
+              count++;
+            }
+            if (count < 1) throw new Error("Missing JSON-LD block in site/index.html");
+            for (const f of ["site/robots.txt", "site/sitemap.xml", "site/llms.txt", "site/assets/social-preview.png"]) {
+              if (!fs.existsSync(f)) throw new Error("Missing site asset: " + f);
+            }
+            console.log("Validated site/ with", count, "JSON-LD block(s)");
+          '
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload site/ artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

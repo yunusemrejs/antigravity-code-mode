@@ -1,0 +1,18 @@
+# robots.txt for https://yunusemrejs.github.io/antigravity-code-mode/
+
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://yunusemrejs.github.io/antigravity-code-mode/sitemap.xml

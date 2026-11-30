@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://yunusemrejs.github.io/antigravity-code-mode/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://yunusemrejs.github.io/antigravity-code-mode/assets/social-preview.png</image:loc>
+      <image:title>Antigravity Code Mode — QuickJS-NG WASM Sandbox and BM25 MCP Gateway</image:title>
+      <image:caption>Dark-obsidian architectural preview showing 97.8% context token reduction from 40,894 to 904 tokens.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://yunusemrejs.github.io/antigravity-code-mode/llms.txt</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>

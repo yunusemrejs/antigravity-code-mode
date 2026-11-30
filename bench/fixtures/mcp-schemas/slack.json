@@ -1,0 +1,126 @@
+{
+  "server": "slack",
+  "description": "Slack workspace channels, threads, search, user lookup, and incident notifications MCP server",
+  "tools": [
+    {
+      "name": "list_channels",
+      "description": "List public and private Slack channels the bot has access to.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "types": { "type": "string", "description": "Comma-separated channel types (public_channel,private_channel)" },
+          "limit": { "type": "number", "description": "Max channels to return" }
+        }
+      }
+    },
+    {
+      "name": "get_channel_history",
+      "description": "Fetch recent messages from a Slack channel by channel ID.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "channel": { "type": "string", "description": "Slack channel ID e.g. C012345" },
+          "limit": { "type": "number", "description": "Max messages to retrieve" },
+          "oldest": { "type": "string", "description": "Unix timestamp lower bound" }
+        },
+        "required": ["channel"]
+      }
+    },
+    {
+      "name": "get_thread_replies",
+      "description": "Fetch all replies in a Slack message thread.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "channel": { "type": "string", "description": "Slack channel ID" },
+          "thread_ts": { "type": "string", "description": "Parent message timestamp" },
+          "limit": { "type": "number", "description": "Max replies to return" }
+        },
+        "required": ["channel", "thread_ts"]
+      }
+    },
+    {
+      "name": "search_messages",
+      "description": "Search Slack messages across channels using Slack search modifiers.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": { "type": "string", "description": "Search query with optional in:#channel or from:@user" },
+          "sort": { "type": "string", "enum": ["score", "timestamp"], "description": "Sort mode" },
+          "count": { "type": "number", "description": "Number of matches to return" }
+        },
+        "required": ["query"]
+      }
+    },
+    {
+      "name": "post_message",
+      "description": "Post a message or thread reply to a Slack channel.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "channel": { "type": "string", "description": "Target Slack channel ID" },
+          "text": { "type": "string", "description": "Message text in Slack mrkdwn" },
+          "thread_ts": { "type": "string", "description": "Optional parent thread timestamp" }
+        },
+        "required": ["channel", "text"]
+      }
+    },
+    {
+      "name": "add_reaction",
+      "description": "Add an emoji reaction to a Slack message.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "channel": { "type": "string", "description": "Channel ID" },
+          "timestamp": { "type": "string", "description": "Message timestamp" },
+          "name": { "type": "string", "description": "Emoji name without colons" }
+        },
+        "required": ["channel", "timestamp", "name"]
+      }
+    },
+    {
+      "name": "lookup_user",
+      "description": "Look up a Slack user profile by email or user ID.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "user_id": { "type": "string", "description": "Slack user ID" },
+          "email": { "type": "string", "description": "Email address" }
+        }
+      }
+    },
+    {
+      "name": "list_bookmarks",
+      "description": "List pinned bookmarks and runbook links for a Slack channel.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "channel": { "type": "string", "description": "Channel ID" }
+        },
+        "required": ["channel"]
+      }
+    },
+    {
+      "name": "set_channel_topic",
+      "description": "Update a channel topic such as active incident status or on-call engineer.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "channel": { "type": "string", "description": "Channel ID" },
+          "topic": { "type": "string", "description": "New channel topic" }
+        },
+        "required": ["channel", "topic"]
+      }
+    },
+    {
+      "name": "list_usergroups",
+      "description": "List Slack user groups and on-call handles.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "include_users": { "type": "boolean", "description": "Include member user IDs" }
+        }
+      }
+    }
+  ]
+}

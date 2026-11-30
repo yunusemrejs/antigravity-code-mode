@@ -1,0 +1,3806 @@
+{
+  "generatedAt": "2026-11-29T00:00:00Z",
+  "totalRecords": 200,
+  "records": [
+    {
+      "id": "INC-1001",
+      "timestamp": "2026-11-29T01:07:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.1,
+      "p99LatencyMs": 86,
+      "affectedUsers": 1,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #1",
+      "traceId": "4bf92f3577b34da6a3ce929d00000001",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:0"
+      ]
+    },
+    {
+      "id": "INC-1002",
+      "timestamp": "2026-11-29T02:14:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.2,
+      "p99LatencyMs": 87,
+      "affectedUsers": 2,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #2",
+      "traceId": "4bf92f3577b34da6a3ce929d00000002",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:0"
+      ]
+    },
+    {
+      "id": "INC-1003",
+      "timestamp": "2026-11-29T03:21:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.3,
+      "p99LatencyMs": 88,
+      "affectedUsers": 3,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #3",
+      "traceId": "4bf92f3577b34da6a3ce929d00000003",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:0"
+      ]
+    },
+    {
+      "id": "INC-1004",
+      "timestamp": "2026-11-29T04:28:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "acknowledged",
+      "errorRatePct": 0.4,
+      "p99LatencyMs": 89,
+      "affectedUsers": 4,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #4",
+      "traceId": "4bf92f3577b34da6a3ce929d00000004",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:0"
+      ]
+    },
+    {
+      "id": "INC-1005",
+      "timestamp": "2026-11-29T05:35:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.5,
+      "p99LatencyMs": 90,
+      "affectedUsers": 5,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #5",
+      "traceId": "4bf92f3577b34da6a3ce929d00000005",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:0"
+      ]
+    },
+    {
+      "id": "INC-1006",
+      "timestamp": "2026-11-29T06:42:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.6,
+      "p99LatencyMs": 91,
+      "affectedUsers": 6,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #6",
+      "traceId": "4bf92f3577b34da6a3ce929d00000006",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:0"
+      ]
+    },
+    {
+      "id": "INC-1007",
+      "timestamp": "2026-11-29T07:49:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.7,
+      "p99LatencyMs": 92,
+      "affectedUsers": 7,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #7",
+      "traceId": "4bf92f3577b34da6a3ce929d00000007",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:0"
+      ]
+    },
+    {
+      "id": "INC-1008",
+      "timestamp": "2026-11-29T08:56:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "acknowledged",
+      "errorRatePct": 0.8,
+      "p99LatencyMs": 93,
+      "affectedUsers": 8,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #8",
+      "traceId": "4bf92f3577b34da6a3ce929d00000008",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:0"
+      ]
+    },
+    {
+      "id": "INC-1009",
+      "timestamp": "2026-11-29T09:03:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.9,
+      "p99LatencyMs": 94,
+      "affectedUsers": 9,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #9",
+      "traceId": "4bf92f3577b34da6a3ce929d00000009",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:0"
+      ]
+    },
+    {
+      "id": "INC-1010",
+      "timestamp": "2026-11-29T10:10:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 1,
+      "p99LatencyMs": 95,
+      "affectedUsers": 10,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #10",
+      "traceId": "4bf92f3577b34da6a3ce929d00000010",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:0"
+      ]
+    },
+    {
+      "id": "INC-1011",
+      "timestamp": "2026-11-29T11:17:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 1.1,
+      "p99LatencyMs": 96,
+      "affectedUsers": 11,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #11",
+      "traceId": "4bf92f3577b34da6a3ce929d00000011",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:0"
+      ]
+    },
+    {
+      "id": "INC-1012",
+      "timestamp": "2026-11-29T12:24:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "acknowledged",
+      "errorRatePct": 1.2,
+      "p99LatencyMs": 97,
+      "affectedUsers": 12,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #12",
+      "traceId": "4bf92f3577b34da6a3ce929d00000012",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:0"
+      ]
+    },
+    {
+      "id": "INC-1013",
+      "timestamp": "2026-11-29T13:31:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 1.3,
+      "p99LatencyMs": 98,
+      "affectedUsers": 13,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #13",
+      "traceId": "4bf92f3577b34da6a3ce929d00000013",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:0"
+      ]
+    },
+    {
+      "id": "INC-1014",
+      "timestamp": "2026-11-29T14:38:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 1.4,
+      "p99LatencyMs": 99,
+      "affectedUsers": 14,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #14",
+      "traceId": "4bf92f3577b34da6a3ce929d00000014",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:0"
+      ]
+    },
+    {
+      "id": "INC-1015",
+      "timestamp": "2026-11-29T15:45:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0,
+      "p99LatencyMs": 100,
+      "affectedUsers": 15,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #15",
+      "traceId": "4bf92f3577b34da6a3ce929d00000015",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:0"
+      ]
+    },
+    {
+      "id": "INC-1016",
+      "timestamp": "2026-11-29T16:52:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "acknowledged",
+      "errorRatePct": 0.1,
+      "p99LatencyMs": 101,
+      "affectedUsers": 16,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #16",
+      "traceId": "4bf92f3577b34da6a3ce929d00000016",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:0"
+      ]
+    },
+    {
+      "id": "INC-1017",
+      "timestamp": "2026-11-29T17:59:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P0",
+      "status": "triggered",
+      "errorRatePct": 15.4,
+      "p99LatencyMs": 2451,
+      "affectedUsers": 1387,
+      "message": "Upstream connection pool exhausted on webhooks-relay (ap-northeast-1); circuit breaker tripped after 3 consecutive timeouts",
+      "traceId": "4bf92f3577b34da6a3ce929d00000017",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p0",
+        "batch:0"
+      ]
+    },
+    {
+      "id": "INC-1018",
+      "timestamp": "2026-11-29T18:06:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.3,
+      "p99LatencyMs": 103,
+      "affectedUsers": 18,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #18",
+      "traceId": "4bf92f3577b34da6a3ce929d00000018",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:0"
+      ]
+    },
+    {
+      "id": "INC-1019",
+      "timestamp": "2026-11-29T19:13:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.4,
+      "p99LatencyMs": 104,
+      "affectedUsers": 19,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #19",
+      "traceId": "4bf92f3577b34da6a3ce929d00000019",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:0"
+      ]
+    },
+    {
+      "id": "INC-1020",
+      "timestamp": "2026-11-29T20:20:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "acknowledged",
+      "errorRatePct": 0.5,
+      "p99LatencyMs": 105,
+      "affectedUsers": 20,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #20",
+      "traceId": "4bf92f3577b34da6a3ce929d00000020",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:0"
+      ]
+    },
+    {
+      "id": "INC-1021",
+      "timestamp": "2026-11-29T21:27:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.6,
+      "p99LatencyMs": 106,
+      "affectedUsers": 21,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #21",
+      "traceId": "4bf92f3577b34da6a3ce929d00000021",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:0"
+      ]
+    },
+    {
+      "id": "INC-1022",
+      "timestamp": "2026-11-29T22:34:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.7,
+      "p99LatencyMs": 107,
+      "affectedUsers": 22,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #22",
+      "traceId": "4bf92f3577b34da6a3ce929d00000022",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:0"
+      ]
+    },
+    {
+      "id": "INC-1023",
+      "timestamp": "2026-11-29T23:41:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.8,
+      "p99LatencyMs": 108,
+      "affectedUsers": 23,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #23",
+      "traceId": "4bf92f3577b34da6a3ce929d00000023",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:0"
+      ]
+    },
+    {
+      "id": "INC-1024",
+      "timestamp": "2026-11-29T00:48:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "acknowledged",
+      "errorRatePct": 0.9,
+      "p99LatencyMs": 109,
+      "affectedUsers": 24,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #24",
+      "traceId": "4bf92f3577b34da6a3ce929d00000024",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:0"
+      ]
+    },
+    {
+      "id": "INC-1025",
+      "timestamp": "2026-11-29T01:55:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 1,
+      "p99LatencyMs": 110,
+      "affectedUsers": 25,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #25",
+      "traceId": "4bf92f3577b34da6a3ce929d00000025",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:1"
+      ]
+    },
+    {
+      "id": "INC-1026",
+      "timestamp": "2026-11-29T02:02:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 1.1,
+      "p99LatencyMs": 111,
+      "affectedUsers": 26,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #26",
+      "traceId": "4bf92f3577b34da6a3ce929d00000026",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:1"
+      ]
+    },
+    {
+      "id": "INC-1027",
+      "timestamp": "2026-11-29T03:09:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 1.2,
+      "p99LatencyMs": 112,
+      "affectedUsers": 27,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #27",
+      "traceId": "4bf92f3577b34da6a3ce929d00000027",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:1"
+      ]
+    },
+    {
+      "id": "INC-1028",
+      "timestamp": "2026-11-29T04:16:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "acknowledged",
+      "errorRatePct": 1.3,
+      "p99LatencyMs": 113,
+      "affectedUsers": 28,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #28",
+      "traceId": "4bf92f3577b34da6a3ce929d00000028",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:1"
+      ]
+    },
+    {
+      "id": "INC-1029",
+      "timestamp": "2026-11-29T05:23:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 1.4,
+      "p99LatencyMs": 114,
+      "affectedUsers": 29,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #29",
+      "traceId": "4bf92f3577b34da6a3ce929d00000029",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:1"
+      ]
+    },
+    {
+      "id": "INC-1030",
+      "timestamp": "2026-11-29T06:30:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0,
+      "p99LatencyMs": 115,
+      "affectedUsers": 30,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #30",
+      "traceId": "4bf92f3577b34da6a3ce929d00000030",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:1"
+      ]
+    },
+    {
+      "id": "INC-1031",
+      "timestamp": "2026-11-29T07:37:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.1,
+      "p99LatencyMs": 116,
+      "affectedUsers": 31,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #31",
+      "traceId": "4bf92f3577b34da6a3ce929d00000031",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:1"
+      ]
+    },
+    {
+      "id": "INC-1032",
+      "timestamp": "2026-11-29T08:44:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "acknowledged",
+      "errorRatePct": 0.2,
+      "p99LatencyMs": 117,
+      "affectedUsers": 32,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #32",
+      "traceId": "4bf92f3577b34da6a3ce929d00000032",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:1"
+      ]
+    },
+    {
+      "id": "INC-1033",
+      "timestamp": "2026-11-29T09:51:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.3,
+      "p99LatencyMs": 118,
+      "affectedUsers": 33,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #33",
+      "traceId": "4bf92f3577b34da6a3ce929d00000033",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:1"
+      ]
+    },
+    {
+      "id": "INC-1034",
+      "timestamp": "2026-11-29T10:58:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.4,
+      "p99LatencyMs": 119,
+      "affectedUsers": 34,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #34",
+      "traceId": "4bf92f3577b34da6a3ce929d00000034",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:1"
+      ]
+    },
+    {
+      "id": "INC-1035",
+      "timestamp": "2026-11-29T11:05:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.5,
+      "p99LatencyMs": 120,
+      "affectedUsers": 35,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #35",
+      "traceId": "4bf92f3577b34da6a3ce929d00000035",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:1"
+      ]
+    },
+    {
+      "id": "INC-1036",
+      "timestamp": "2026-11-29T12:12:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "acknowledged",
+      "errorRatePct": 0.6,
+      "p99LatencyMs": 121,
+      "affectedUsers": 36,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #36",
+      "traceId": "4bf92f3577b34da6a3ce929d00000036",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:1"
+      ]
+    },
+    {
+      "id": "INC-1037",
+      "timestamp": "2026-11-29T13:19:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.7,
+      "p99LatencyMs": 122,
+      "affectedUsers": 37,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #37",
+      "traceId": "4bf92f3577b34da6a3ce929d00000037",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:1"
+      ]
+    },
+    {
+      "id": "INC-1038",
+      "timestamp": "2026-11-29T14:26:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.8,
+      "p99LatencyMs": 123,
+      "affectedUsers": 38,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #38",
+      "traceId": "4bf92f3577b34da6a3ce929d00000038",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:1"
+      ]
+    },
+    {
+      "id": "INC-1039",
+      "timestamp": "2026-11-29T15:33:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.9,
+      "p99LatencyMs": 124,
+      "affectedUsers": 39,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #39",
+      "traceId": "4bf92f3577b34da6a3ce929d00000039",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:1"
+      ]
+    },
+    {
+      "id": "INC-1040",
+      "timestamp": "2026-11-29T16:40:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "acknowledged",
+      "errorRatePct": 1,
+      "p99LatencyMs": 125,
+      "affectedUsers": 0,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #40",
+      "traceId": "4bf92f3577b34da6a3ce929d00000040",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:1"
+      ]
+    },
+    {
+      "id": "INC-1041",
+      "timestamp": "2026-11-29T17:47:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 1.1,
+      "p99LatencyMs": 126,
+      "affectedUsers": 1,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #41",
+      "traceId": "4bf92f3577b34da6a3ce929d00000041",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:1"
+      ]
+    },
+    {
+      "id": "INC-1042",
+      "timestamp": "2026-11-29T18:54:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 1.2,
+      "p99LatencyMs": 127,
+      "affectedUsers": 2,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #42",
+      "traceId": "4bf92f3577b34da6a3ce929d00000042",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:1"
+      ]
+    },
+    {
+      "id": "INC-1043",
+      "timestamp": "2026-11-29T19:01:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 1.3,
+      "p99LatencyMs": 128,
+      "affectedUsers": 3,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #43",
+      "traceId": "4bf92f3577b34da6a3ce929d00000043",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:1"
+      ]
+    },
+    {
+      "id": "INC-1044",
+      "timestamp": "2026-11-29T20:08:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "acknowledged",
+      "errorRatePct": 1.4,
+      "p99LatencyMs": 129,
+      "affectedUsers": 4,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #44",
+      "traceId": "4bf92f3577b34da6a3ce929d00000044",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:1"
+      ]
+    },
+    {
+      "id": "INC-1045",
+      "timestamp": "2026-11-29T21:15:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0,
+      "p99LatencyMs": 130,
+      "affectedUsers": 5,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #45",
+      "traceId": "4bf92f3577b34da6a3ce929d00000045",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:1"
+      ]
+    },
+    {
+      "id": "INC-1046",
+      "timestamp": "2026-11-29T22:22:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.1,
+      "p99LatencyMs": 131,
+      "affectedUsers": 6,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #46",
+      "traceId": "4bf92f3577b34da6a3ce929d00000046",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:1"
+      ]
+    },
+    {
+      "id": "INC-1047",
+      "timestamp": "2026-11-29T23:29:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.2,
+      "p99LatencyMs": 132,
+      "affectedUsers": 7,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #47",
+      "traceId": "4bf92f3577b34da6a3ce929d00000047",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:1"
+      ]
+    },
+    {
+      "id": "INC-1048",
+      "timestamp": "2026-11-29T00:36:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "acknowledged",
+      "errorRatePct": 0.3,
+      "p99LatencyMs": 133,
+      "affectedUsers": 8,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #48",
+      "traceId": "4bf92f3577b34da6a3ce929d00000048",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:1"
+      ]
+    },
+    {
+      "id": "INC-1049",
+      "timestamp": "2026-11-29T01:43:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.4,
+      "p99LatencyMs": 134,
+      "affectedUsers": 9,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #49",
+      "traceId": "4bf92f3577b34da6a3ce929d00000049",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:1"
+      ]
+    },
+    {
+      "id": "INC-1050",
+      "timestamp": "2026-11-29T02:50:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.5,
+      "p99LatencyMs": 135,
+      "affectedUsers": 10,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #50",
+      "traceId": "4bf92f3577b34da6a3ce929d00000050",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:2"
+      ]
+    },
+    {
+      "id": "INC-1051",
+      "timestamp": "2026-11-29T03:57:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.6,
+      "p99LatencyMs": 136,
+      "affectedUsers": 11,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #51",
+      "traceId": "4bf92f3577b34da6a3ce929d00000051",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:2"
+      ]
+    },
+    {
+      "id": "INC-1052",
+      "timestamp": "2026-11-29T04:04:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "acknowledged",
+      "errorRatePct": 0.7,
+      "p99LatencyMs": 137,
+      "affectedUsers": 12,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #52",
+      "traceId": "4bf92f3577b34da6a3ce929d00000052",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:2"
+      ]
+    },
+    {
+      "id": "INC-1053",
+      "timestamp": "2026-11-29T05:11:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.8,
+      "p99LatencyMs": 138,
+      "affectedUsers": 13,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #53",
+      "traceId": "4bf92f3577b34da6a3ce929d00000053",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:2"
+      ]
+    },
+    {
+      "id": "INC-1054",
+      "timestamp": "2026-11-29T06:18:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P0",
+      "status": "triggered",
+      "errorRatePct": 17.4,
+      "p99LatencyMs": 2562,
+      "affectedUsers": 1794,
+      "message": "Upstream connection pool exhausted on checkout-api (us-east-1); circuit breaker tripped after 3 consecutive timeouts",
+      "traceId": "4bf92f3577b34da6a3ce929d00000054",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p0",
+        "batch:2"
+      ]
+    },
+    {
+      "id": "INC-1055",
+      "timestamp": "2026-11-29T07:25:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 1,
+      "p99LatencyMs": 140,
+      "affectedUsers": 15,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #55",
+      "traceId": "4bf92f3577b34da6a3ce929d00000055",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:2"
+      ]
+    },
+    {
+      "id": "INC-1056",
+      "timestamp": "2026-11-29T08:32:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "acknowledged",
+      "errorRatePct": 1.1,
+      "p99LatencyMs": 141,
+      "affectedUsers": 16,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #56",
+      "traceId": "4bf92f3577b34da6a3ce929d00000056",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:2"
+      ]
+    },
+    {
+      "id": "INC-1057",
+      "timestamp": "2026-11-29T09:39:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 1.2,
+      "p99LatencyMs": 142,
+      "affectedUsers": 17,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #57",
+      "traceId": "4bf92f3577b34da6a3ce929d00000057",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:2"
+      ]
+    },
+    {
+      "id": "INC-1058",
+      "timestamp": "2026-11-29T10:46:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 1.3,
+      "p99LatencyMs": 143,
+      "affectedUsers": 18,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #58",
+      "traceId": "4bf92f3577b34da6a3ce929d00000058",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:2"
+      ]
+    },
+    {
+      "id": "INC-1059",
+      "timestamp": "2026-11-29T11:53:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 1.4,
+      "p99LatencyMs": 144,
+      "affectedUsers": 19,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #59",
+      "traceId": "4bf92f3577b34da6a3ce929d00000059",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:2"
+      ]
+    },
+    {
+      "id": "INC-1060",
+      "timestamp": "2026-11-29T12:00:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "acknowledged",
+      "errorRatePct": 0,
+      "p99LatencyMs": 145,
+      "affectedUsers": 20,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #60",
+      "traceId": "4bf92f3577b34da6a3ce929d00000060",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:2"
+      ]
+    },
+    {
+      "id": "INC-1061",
+      "timestamp": "2026-11-29T13:07:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.1,
+      "p99LatencyMs": 146,
+      "affectedUsers": 21,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #61",
+      "traceId": "4bf92f3577b34da6a3ce929d00000061",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:2"
+      ]
+    },
+    {
+      "id": "INC-1062",
+      "timestamp": "2026-11-29T14:14:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.2,
+      "p99LatencyMs": 147,
+      "affectedUsers": 22,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #62",
+      "traceId": "4bf92f3577b34da6a3ce929d00000062",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:2"
+      ]
+    },
+    {
+      "id": "INC-1063",
+      "timestamp": "2026-11-29T15:21:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.3,
+      "p99LatencyMs": 148,
+      "affectedUsers": 23,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #63",
+      "traceId": "4bf92f3577b34da6a3ce929d00000063",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:2"
+      ]
+    },
+    {
+      "id": "INC-1064",
+      "timestamp": "2026-11-29T16:28:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "acknowledged",
+      "errorRatePct": 0.4,
+      "p99LatencyMs": 149,
+      "affectedUsers": 24,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #64",
+      "traceId": "4bf92f3577b34da6a3ce929d00000064",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:2"
+      ]
+    },
+    {
+      "id": "INC-1065",
+      "timestamp": "2026-11-29T17:35:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.5,
+      "p99LatencyMs": 150,
+      "affectedUsers": 25,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #65",
+      "traceId": "4bf92f3577b34da6a3ce929d00000065",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:2"
+      ]
+    },
+    {
+      "id": "INC-1066",
+      "timestamp": "2026-11-29T18:42:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.6,
+      "p99LatencyMs": 151,
+      "affectedUsers": 26,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #66",
+      "traceId": "4bf92f3577b34da6a3ce929d00000066",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:2"
+      ]
+    },
+    {
+      "id": "INC-1067",
+      "timestamp": "2026-11-29T19:49:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.7,
+      "p99LatencyMs": 152,
+      "affectedUsers": 27,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #67",
+      "traceId": "4bf92f3577b34da6a3ce929d00000067",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:2"
+      ]
+    },
+    {
+      "id": "INC-1068",
+      "timestamp": "2026-11-29T20:56:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "acknowledged",
+      "errorRatePct": 0.8,
+      "p99LatencyMs": 153,
+      "affectedUsers": 28,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #68",
+      "traceId": "4bf92f3577b34da6a3ce929d00000068",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:2"
+      ]
+    },
+    {
+      "id": "INC-1069",
+      "timestamp": "2026-11-29T21:03:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.9,
+      "p99LatencyMs": 154,
+      "affectedUsers": 29,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #69",
+      "traceId": "4bf92f3577b34da6a3ce929d00000069",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:2"
+      ]
+    },
+    {
+      "id": "INC-1070",
+      "timestamp": "2026-11-29T22:10:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 1,
+      "p99LatencyMs": 155,
+      "affectedUsers": 30,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #70",
+      "traceId": "4bf92f3577b34da6a3ce929d00000070",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:2"
+      ]
+    },
+    {
+      "id": "INC-1071",
+      "timestamp": "2026-11-29T23:17:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 1.1,
+      "p99LatencyMs": 156,
+      "affectedUsers": 31,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #71",
+      "traceId": "4bf92f3577b34da6a3ce929d00000071",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:2"
+      ]
+    },
+    {
+      "id": "INC-1072",
+      "timestamp": "2026-11-29T00:24:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "acknowledged",
+      "errorRatePct": 1.2,
+      "p99LatencyMs": 157,
+      "affectedUsers": 32,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #72",
+      "traceId": "4bf92f3577b34da6a3ce929d00000072",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:2"
+      ]
+    },
+    {
+      "id": "INC-1073",
+      "timestamp": "2026-11-29T01:31:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 1.3,
+      "p99LatencyMs": 158,
+      "affectedUsers": 33,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #73",
+      "traceId": "4bf92f3577b34da6a3ce929d00000073",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:2"
+      ]
+    },
+    {
+      "id": "INC-1074",
+      "timestamp": "2026-11-29T02:38:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 1.4,
+      "p99LatencyMs": 159,
+      "affectedUsers": 34,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #74",
+      "traceId": "4bf92f3577b34da6a3ce929d00000074",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:2"
+      ]
+    },
+    {
+      "id": "INC-1075",
+      "timestamp": "2026-11-29T03:45:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0,
+      "p99LatencyMs": 160,
+      "affectedUsers": 35,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #75",
+      "traceId": "4bf92f3577b34da6a3ce929d00000075",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:3"
+      ]
+    },
+    {
+      "id": "INC-1076",
+      "timestamp": "2026-11-29T04:52:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "acknowledged",
+      "errorRatePct": 0.1,
+      "p99LatencyMs": 161,
+      "affectedUsers": 36,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #76",
+      "traceId": "4bf92f3577b34da6a3ce929d00000076",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:3"
+      ]
+    },
+    {
+      "id": "INC-1077",
+      "timestamp": "2026-11-29T05:59:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.2,
+      "p99LatencyMs": 162,
+      "affectedUsers": 37,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #77",
+      "traceId": "4bf92f3577b34da6a3ce929d00000077",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:3"
+      ]
+    },
+    {
+      "id": "INC-1078",
+      "timestamp": "2026-11-29T06:06:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.3,
+      "p99LatencyMs": 163,
+      "affectedUsers": 38,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #78",
+      "traceId": "4bf92f3577b34da6a3ce929d00000078",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:3"
+      ]
+    },
+    {
+      "id": "INC-1079",
+      "timestamp": "2026-11-29T07:13:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.4,
+      "p99LatencyMs": 164,
+      "affectedUsers": 39,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #79",
+      "traceId": "4bf92f3577b34da6a3ce929d00000079",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:3"
+      ]
+    },
+    {
+      "id": "INC-1080",
+      "timestamp": "2026-11-29T08:20:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "acknowledged",
+      "errorRatePct": 0.5,
+      "p99LatencyMs": 165,
+      "affectedUsers": 0,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #80",
+      "traceId": "4bf92f3577b34da6a3ce929d00000080",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:3"
+      ]
+    },
+    {
+      "id": "INC-1081",
+      "timestamp": "2026-11-29T09:27:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.6,
+      "p99LatencyMs": 166,
+      "affectedUsers": 1,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #81",
+      "traceId": "4bf92f3577b34da6a3ce929d00000081",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:3"
+      ]
+    },
+    {
+      "id": "INC-1082",
+      "timestamp": "2026-11-29T10:34:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.7,
+      "p99LatencyMs": 167,
+      "affectedUsers": 2,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #82",
+      "traceId": "4bf92f3577b34da6a3ce929d00000082",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:3"
+      ]
+    },
+    {
+      "id": "INC-1083",
+      "timestamp": "2026-11-29T11:41:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.8,
+      "p99LatencyMs": 168,
+      "affectedUsers": 3,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #83",
+      "traceId": "4bf92f3577b34da6a3ce929d00000083",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:3"
+      ]
+    },
+    {
+      "id": "INC-1084",
+      "timestamp": "2026-11-29T12:48:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "acknowledged",
+      "errorRatePct": 0.9,
+      "p99LatencyMs": 169,
+      "affectedUsers": 4,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #84",
+      "traceId": "4bf92f3577b34da6a3ce929d00000084",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:3"
+      ]
+    },
+    {
+      "id": "INC-1085",
+      "timestamp": "2026-11-29T13:55:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 1,
+      "p99LatencyMs": 170,
+      "affectedUsers": 5,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #85",
+      "traceId": "4bf92f3577b34da6a3ce929d00000085",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:3"
+      ]
+    },
+    {
+      "id": "INC-1086",
+      "timestamp": "2026-11-29T14:02:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 1.1,
+      "p99LatencyMs": 171,
+      "affectedUsers": 6,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #86",
+      "traceId": "4bf92f3577b34da6a3ce929d00000086",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:3"
+      ]
+    },
+    {
+      "id": "INC-1087",
+      "timestamp": "2026-11-29T15:09:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 1.2,
+      "p99LatencyMs": 172,
+      "affectedUsers": 7,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #87",
+      "traceId": "4bf92f3577b34da6a3ce929d00000087",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:3"
+      ]
+    },
+    {
+      "id": "INC-1088",
+      "timestamp": "2026-11-29T16:16:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "acknowledged",
+      "errorRatePct": 1.3,
+      "p99LatencyMs": 173,
+      "affectedUsers": 8,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #88",
+      "traceId": "4bf92f3577b34da6a3ce929d00000088",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:3"
+      ]
+    },
+    {
+      "id": "INC-1089",
+      "timestamp": "2026-11-29T17:23:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 1.4,
+      "p99LatencyMs": 174,
+      "affectedUsers": 9,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #89",
+      "traceId": "4bf92f3577b34da6a3ce929d00000089",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:3"
+      ]
+    },
+    {
+      "id": "INC-1090",
+      "timestamp": "2026-11-29T18:30:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0,
+      "p99LatencyMs": 175,
+      "affectedUsers": 10,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #90",
+      "traceId": "4bf92f3577b34da6a3ce929d00000090",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:3"
+      ]
+    },
+    {
+      "id": "INC-1091",
+      "timestamp": "2026-11-29T19:37:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.1,
+      "p99LatencyMs": 176,
+      "affectedUsers": 11,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #91",
+      "traceId": "4bf92f3577b34da6a3ce929d00000091",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:3"
+      ]
+    },
+    {
+      "id": "INC-1092",
+      "timestamp": "2026-11-29T20:44:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "acknowledged",
+      "errorRatePct": 0.2,
+      "p99LatencyMs": 177,
+      "affectedUsers": 12,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #92",
+      "traceId": "4bf92f3577b34da6a3ce929d00000092",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:3"
+      ]
+    },
+    {
+      "id": "INC-1093",
+      "timestamp": "2026-11-29T21:51:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P0",
+      "status": "triggered",
+      "errorRatePct": 14.4,
+      "p99LatencyMs": 2679,
+      "affectedUsers": 2223,
+      "message": "Upstream connection pool exhausted on search-indexer (us-east-1); circuit breaker tripped after 3 consecutive timeouts",
+      "traceId": "4bf92f3577b34da6a3ce929d00000093",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p0",
+        "batch:3"
+      ]
+    },
+    {
+      "id": "INC-1094",
+      "timestamp": "2026-11-29T22:58:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.4,
+      "p99LatencyMs": 179,
+      "affectedUsers": 14,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #94",
+      "traceId": "4bf92f3577b34da6a3ce929d00000094",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:3"
+      ]
+    },
+    {
+      "id": "INC-1095",
+      "timestamp": "2026-11-29T23:05:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.5,
+      "p99LatencyMs": 180,
+      "affectedUsers": 15,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #95",
+      "traceId": "4bf92f3577b34da6a3ce929d00000095",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:3"
+      ]
+    },
+    {
+      "id": "INC-1096",
+      "timestamp": "2026-11-29T00:12:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "acknowledged",
+      "errorRatePct": 0.6,
+      "p99LatencyMs": 181,
+      "affectedUsers": 16,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #96",
+      "traceId": "4bf92f3577b34da6a3ce929d00000096",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:3"
+      ]
+    },
+    {
+      "id": "INC-1097",
+      "timestamp": "2026-11-29T01:19:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.7,
+      "p99LatencyMs": 182,
+      "affectedUsers": 17,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #97",
+      "traceId": "4bf92f3577b34da6a3ce929d00000097",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:3"
+      ]
+    },
+    {
+      "id": "INC-1098",
+      "timestamp": "2026-11-29T02:26:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.8,
+      "p99LatencyMs": 183,
+      "affectedUsers": 18,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #98",
+      "traceId": "4bf92f3577b34da6a3ce929d00000098",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:3"
+      ]
+    },
+    {
+      "id": "INC-1099",
+      "timestamp": "2026-11-29T03:33:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.9,
+      "p99LatencyMs": 184,
+      "affectedUsers": 19,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #99",
+      "traceId": "4bf92f3577b34da6a3ce929d00000099",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:3"
+      ]
+    },
+    {
+      "id": "INC-1100",
+      "timestamp": "2026-11-29T04:40:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "acknowledged",
+      "errorRatePct": 1,
+      "p99LatencyMs": 185,
+      "affectedUsers": 20,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #100",
+      "traceId": "4bf92f3577b34da6a3ce929d00000100",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:4"
+      ]
+    },
+    {
+      "id": "INC-1101",
+      "timestamp": "2026-11-29T05:47:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 1.1,
+      "p99LatencyMs": 186,
+      "affectedUsers": 21,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #101",
+      "traceId": "4bf92f3577b34da6a3ce929d00000101",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:4"
+      ]
+    },
+    {
+      "id": "INC-1102",
+      "timestamp": "2026-11-29T06:54:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 1.2,
+      "p99LatencyMs": 187,
+      "affectedUsers": 22,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #102",
+      "traceId": "4bf92f3577b34da6a3ce929d00000102",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:4"
+      ]
+    },
+    {
+      "id": "INC-1103",
+      "timestamp": "2026-11-29T07:01:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 1.3,
+      "p99LatencyMs": 188,
+      "affectedUsers": 23,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #103",
+      "traceId": "4bf92f3577b34da6a3ce929d00000103",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:4"
+      ]
+    },
+    {
+      "id": "INC-1104",
+      "timestamp": "2026-11-29T08:08:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "acknowledged",
+      "errorRatePct": 1.4,
+      "p99LatencyMs": 189,
+      "affectedUsers": 24,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #104",
+      "traceId": "4bf92f3577b34da6a3ce929d00000104",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:4"
+      ]
+    },
+    {
+      "id": "INC-1105",
+      "timestamp": "2026-11-29T09:15:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0,
+      "p99LatencyMs": 190,
+      "affectedUsers": 25,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #105",
+      "traceId": "4bf92f3577b34da6a3ce929d00000105",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:4"
+      ]
+    },
+    {
+      "id": "INC-1106",
+      "timestamp": "2026-11-29T10:22:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.1,
+      "p99LatencyMs": 191,
+      "affectedUsers": 26,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #106",
+      "traceId": "4bf92f3577b34da6a3ce929d00000106",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:4"
+      ]
+    },
+    {
+      "id": "INC-1107",
+      "timestamp": "2026-11-29T11:29:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.2,
+      "p99LatencyMs": 192,
+      "affectedUsers": 27,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #107",
+      "traceId": "4bf92f3577b34da6a3ce929d00000107",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:4"
+      ]
+    },
+    {
+      "id": "INC-1108",
+      "timestamp": "2026-11-29T12:36:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "acknowledged",
+      "errorRatePct": 0.3,
+      "p99LatencyMs": 193,
+      "affectedUsers": 28,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #108",
+      "traceId": "4bf92f3577b34da6a3ce929d00000108",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:4"
+      ]
+    },
+    {
+      "id": "INC-1109",
+      "timestamp": "2026-11-29T13:43:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.4,
+      "p99LatencyMs": 194,
+      "affectedUsers": 29,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #109",
+      "traceId": "4bf92f3577b34da6a3ce929d00000109",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:4"
+      ]
+    },
+    {
+      "id": "INC-1110",
+      "timestamp": "2026-11-29T14:50:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.5,
+      "p99LatencyMs": 195,
+      "affectedUsers": 30,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #110",
+      "traceId": "4bf92f3577b34da6a3ce929d00000110",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:4"
+      ]
+    },
+    {
+      "id": "INC-1111",
+      "timestamp": "2026-11-29T15:57:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.6,
+      "p99LatencyMs": 196,
+      "affectedUsers": 31,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #111",
+      "traceId": "4bf92f3577b34da6a3ce929d00000111",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:4"
+      ]
+    },
+    {
+      "id": "INC-1112",
+      "timestamp": "2026-11-29T16:04:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "acknowledged",
+      "errorRatePct": 0.7,
+      "p99LatencyMs": 197,
+      "affectedUsers": 32,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #112",
+      "traceId": "4bf92f3577b34da6a3ce929d00000112",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:4"
+      ]
+    },
+    {
+      "id": "INC-1113",
+      "timestamp": "2026-11-29T17:11:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.8,
+      "p99LatencyMs": 198,
+      "affectedUsers": 33,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #113",
+      "traceId": "4bf92f3577b34da6a3ce929d00000113",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:4"
+      ]
+    },
+    {
+      "id": "INC-1114",
+      "timestamp": "2026-11-29T18:18:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.9,
+      "p99LatencyMs": 199,
+      "affectedUsers": 34,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #114",
+      "traceId": "4bf92f3577b34da6a3ce929d00000114",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:4"
+      ]
+    },
+    {
+      "id": "INC-1115",
+      "timestamp": "2026-11-29T19:25:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 1,
+      "p99LatencyMs": 200,
+      "affectedUsers": 35,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #115",
+      "traceId": "4bf92f3577b34da6a3ce929d00000115",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:4"
+      ]
+    },
+    {
+      "id": "INC-1116",
+      "timestamp": "2026-11-29T20:32:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "acknowledged",
+      "errorRatePct": 1.1,
+      "p99LatencyMs": 201,
+      "affectedUsers": 36,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #116",
+      "traceId": "4bf92f3577b34da6a3ce929d00000116",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:4"
+      ]
+    },
+    {
+      "id": "INC-1117",
+      "timestamp": "2026-11-29T21:39:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 1.2,
+      "p99LatencyMs": 202,
+      "affectedUsers": 37,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #117",
+      "traceId": "4bf92f3577b34da6a3ce929d00000117",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:4"
+      ]
+    },
+    {
+      "id": "INC-1118",
+      "timestamp": "2026-11-29T22:46:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 1.3,
+      "p99LatencyMs": 203,
+      "affectedUsers": 38,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #118",
+      "traceId": "4bf92f3577b34da6a3ce929d00000118",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:4"
+      ]
+    },
+    {
+      "id": "INC-1119",
+      "timestamp": "2026-11-29T23:53:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 1.4,
+      "p99LatencyMs": 204,
+      "affectedUsers": 39,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #119",
+      "traceId": "4bf92f3577b34da6a3ce929d00000119",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:4"
+      ]
+    },
+    {
+      "id": "INC-1120",
+      "timestamp": "2026-11-29T00:00:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "acknowledged",
+      "errorRatePct": 0,
+      "p99LatencyMs": 205,
+      "affectedUsers": 0,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #120",
+      "traceId": "4bf92f3577b34da6a3ce929d00000120",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:4"
+      ]
+    },
+    {
+      "id": "INC-1121",
+      "timestamp": "2026-11-29T01:07:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.1,
+      "p99LatencyMs": 206,
+      "affectedUsers": 1,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #121",
+      "traceId": "4bf92f3577b34da6a3ce929d00000121",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:4"
+      ]
+    },
+    {
+      "id": "INC-1122",
+      "timestamp": "2026-11-29T02:14:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.2,
+      "p99LatencyMs": 207,
+      "affectedUsers": 2,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #122",
+      "traceId": "4bf92f3577b34da6a3ce929d00000122",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:4"
+      ]
+    },
+    {
+      "id": "INC-1123",
+      "timestamp": "2026-11-29T03:21:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.3,
+      "p99LatencyMs": 208,
+      "affectedUsers": 3,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #123",
+      "traceId": "4bf92f3577b34da6a3ce929d00000123",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:4"
+      ]
+    },
+    {
+      "id": "INC-1124",
+      "timestamp": "2026-11-29T04:28:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "acknowledged",
+      "errorRatePct": 0.4,
+      "p99LatencyMs": 209,
+      "affectedUsers": 4,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #124",
+      "traceId": "4bf92f3577b34da6a3ce929d00000124",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:4"
+      ]
+    },
+    {
+      "id": "INC-1125",
+      "timestamp": "2026-11-29T05:35:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.5,
+      "p99LatencyMs": 210,
+      "affectedUsers": 5,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #125",
+      "traceId": "4bf92f3577b34da6a3ce929d00000125",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:5"
+      ]
+    },
+    {
+      "id": "INC-1126",
+      "timestamp": "2026-11-29T06:42:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.6,
+      "p99LatencyMs": 211,
+      "affectedUsers": 6,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #126",
+      "traceId": "4bf92f3577b34da6a3ce929d00000126",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:5"
+      ]
+    },
+    {
+      "id": "INC-1127",
+      "timestamp": "2026-11-29T07:49:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.7,
+      "p99LatencyMs": 212,
+      "affectedUsers": 7,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #127",
+      "traceId": "4bf92f3577b34da6a3ce929d00000127",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:5"
+      ]
+    },
+    {
+      "id": "INC-1128",
+      "timestamp": "2026-11-29T08:56:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "acknowledged",
+      "errorRatePct": 0.8,
+      "p99LatencyMs": 213,
+      "affectedUsers": 8,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #128",
+      "traceId": "4bf92f3577b34da6a3ce929d00000128",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:5"
+      ]
+    },
+    {
+      "id": "INC-1129",
+      "timestamp": "2026-11-29T09:03:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.9,
+      "p99LatencyMs": 214,
+      "affectedUsers": 9,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #129",
+      "traceId": "4bf92f3577b34da6a3ce929d00000129",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:5"
+      ]
+    },
+    {
+      "id": "INC-1130",
+      "timestamp": "2026-11-29T10:10:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 1,
+      "p99LatencyMs": 215,
+      "affectedUsers": 10,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #130",
+      "traceId": "4bf92f3577b34da6a3ce929d00000130",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:5"
+      ]
+    },
+    {
+      "id": "INC-1131",
+      "timestamp": "2026-11-29T11:17:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 1.1,
+      "p99LatencyMs": 216,
+      "affectedUsers": 11,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #131",
+      "traceId": "4bf92f3577b34da6a3ce929d00000131",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:5"
+      ]
+    },
+    {
+      "id": "INC-1132",
+      "timestamp": "2026-11-29T12:24:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "acknowledged",
+      "errorRatePct": 1.2,
+      "p99LatencyMs": 217,
+      "affectedUsers": 12,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #132",
+      "traceId": "4bf92f3577b34da6a3ce929d00000132",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:5"
+      ]
+    },
+    {
+      "id": "INC-1133",
+      "timestamp": "2026-11-29T13:31:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 1.3,
+      "p99LatencyMs": 218,
+      "affectedUsers": 13,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #133",
+      "traceId": "4bf92f3577b34da6a3ce929d00000133",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:5"
+      ]
+    },
+    {
+      "id": "INC-1134",
+      "timestamp": "2026-11-29T14:38:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 1.4,
+      "p99LatencyMs": 219,
+      "affectedUsers": 14,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #134",
+      "traceId": "4bf92f3577b34da6a3ce929d00000134",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:5"
+      ]
+    },
+    {
+      "id": "INC-1135",
+      "timestamp": "2026-11-29T15:45:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0,
+      "p99LatencyMs": 220,
+      "affectedUsers": 15,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #135",
+      "traceId": "4bf92f3577b34da6a3ce929d00000135",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:5"
+      ]
+    },
+    {
+      "id": "INC-1136",
+      "timestamp": "2026-11-29T16:52:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "acknowledged",
+      "errorRatePct": 0.1,
+      "p99LatencyMs": 221,
+      "affectedUsers": 16,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #136",
+      "traceId": "4bf92f3577b34da6a3ce929d00000136",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:5"
+      ]
+    },
+    {
+      "id": "INC-1137",
+      "timestamp": "2026-11-29T17:59:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.2,
+      "p99LatencyMs": 222,
+      "affectedUsers": 17,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #137",
+      "traceId": "4bf92f3577b34da6a3ce929d00000137",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:5"
+      ]
+    },
+    {
+      "id": "INC-1138",
+      "timestamp": "2026-11-29T18:06:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.3,
+      "p99LatencyMs": 223,
+      "affectedUsers": 18,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #138",
+      "traceId": "4bf92f3577b34da6a3ce929d00000138",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:5"
+      ]
+    },
+    {
+      "id": "INC-1139",
+      "timestamp": "2026-11-29T19:13:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.4,
+      "p99LatencyMs": 224,
+      "affectedUsers": 19,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #139",
+      "traceId": "4bf92f3577b34da6a3ce929d00000139",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:5"
+      ]
+    },
+    {
+      "id": "INC-1140",
+      "timestamp": "2026-11-29T20:20:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "acknowledged",
+      "errorRatePct": 0.5,
+      "p99LatencyMs": 225,
+      "affectedUsers": 20,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #140",
+      "traceId": "4bf92f3577b34da6a3ce929d00000140",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:5"
+      ]
+    },
+    {
+      "id": "INC-1141",
+      "timestamp": "2026-11-29T21:27:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P0",
+      "status": "triggered",
+      "errorRatePct": 13.4,
+      "p99LatencyMs": 2823,
+      "affectedUsers": 2751,
+      "message": "Upstream connection pool exhausted on search-indexer (us-east-1); circuit breaker tripped after 3 consecutive timeouts",
+      "traceId": "4bf92f3577b34da6a3ce929d00000141",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p0",
+        "batch:5"
+      ]
+    },
+    {
+      "id": "INC-1142",
+      "timestamp": "2026-11-29T22:34:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.7,
+      "p99LatencyMs": 227,
+      "affectedUsers": 22,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #142",
+      "traceId": "4bf92f3577b34da6a3ce929d00000142",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:5"
+      ]
+    },
+    {
+      "id": "INC-1143",
+      "timestamp": "2026-11-29T23:41:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.8,
+      "p99LatencyMs": 228,
+      "affectedUsers": 23,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #143",
+      "traceId": "4bf92f3577b34da6a3ce929d00000143",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:5"
+      ]
+    },
+    {
+      "id": "INC-1144",
+      "timestamp": "2026-11-29T00:48:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "acknowledged",
+      "errorRatePct": 0.9,
+      "p99LatencyMs": 229,
+      "affectedUsers": 24,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #144",
+      "traceId": "4bf92f3577b34da6a3ce929d00000144",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:5"
+      ]
+    },
+    {
+      "id": "INC-1145",
+      "timestamp": "2026-11-29T01:55:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 1,
+      "p99LatencyMs": 230,
+      "affectedUsers": 25,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #145",
+      "traceId": "4bf92f3577b34da6a3ce929d00000145",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:5"
+      ]
+    },
+    {
+      "id": "INC-1146",
+      "timestamp": "2026-11-29T02:02:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 1.1,
+      "p99LatencyMs": 231,
+      "affectedUsers": 26,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #146",
+      "traceId": "4bf92f3577b34da6a3ce929d00000146",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:5"
+      ]
+    },
+    {
+      "id": "INC-1147",
+      "timestamp": "2026-11-29T03:09:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 1.2,
+      "p99LatencyMs": 232,
+      "affectedUsers": 27,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #147",
+      "traceId": "4bf92f3577b34da6a3ce929d00000147",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:5"
+      ]
+    },
+    {
+      "id": "INC-1148",
+      "timestamp": "2026-11-29T04:16:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "acknowledged",
+      "errorRatePct": 1.3,
+      "p99LatencyMs": 233,
+      "affectedUsers": 28,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #148",
+      "traceId": "4bf92f3577b34da6a3ce929d00000148",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:5"
+      ]
+    },
+    {
+      "id": "INC-1149",
+      "timestamp": "2026-11-29T05:23:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 1.4,
+      "p99LatencyMs": 234,
+      "affectedUsers": 29,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #149",
+      "traceId": "4bf92f3577b34da6a3ce929d00000149",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:5"
+      ]
+    },
+    {
+      "id": "INC-1150",
+      "timestamp": "2026-11-29T06:30:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0,
+      "p99LatencyMs": 235,
+      "affectedUsers": 30,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #150",
+      "traceId": "4bf92f3577b34da6a3ce929d00000150",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:6"
+      ]
+    },
+    {
+      "id": "INC-1151",
+      "timestamp": "2026-11-29T07:37:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.1,
+      "p99LatencyMs": 236,
+      "affectedUsers": 31,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #151",
+      "traceId": "4bf92f3577b34da6a3ce929d00000151",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:6"
+      ]
+    },
+    {
+      "id": "INC-1152",
+      "timestamp": "2026-11-29T08:44:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "acknowledged",
+      "errorRatePct": 0.2,
+      "p99LatencyMs": 237,
+      "affectedUsers": 32,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #152",
+      "traceId": "4bf92f3577b34da6a3ce929d00000152",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:6"
+      ]
+    },
+    {
+      "id": "INC-1153",
+      "timestamp": "2026-11-29T09:51:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.3,
+      "p99LatencyMs": 238,
+      "affectedUsers": 33,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #153",
+      "traceId": "4bf92f3577b34da6a3ce929d00000153",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:6"
+      ]
+    },
+    {
+      "id": "INC-1154",
+      "timestamp": "2026-11-29T10:58:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.4,
+      "p99LatencyMs": 239,
+      "affectedUsers": 34,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #154",
+      "traceId": "4bf92f3577b34da6a3ce929d00000154",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:6"
+      ]
+    },
+    {
+      "id": "INC-1155",
+      "timestamp": "2026-11-29T11:05:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.5,
+      "p99LatencyMs": 240,
+      "affectedUsers": 35,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #155",
+      "traceId": "4bf92f3577b34da6a3ce929d00000155",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:6"
+      ]
+    },
+    {
+      "id": "INC-1156",
+      "timestamp": "2026-11-29T12:12:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "acknowledged",
+      "errorRatePct": 0.6,
+      "p99LatencyMs": 241,
+      "affectedUsers": 36,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #156",
+      "traceId": "4bf92f3577b34da6a3ce929d00000156",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:6"
+      ]
+    },
+    {
+      "id": "INC-1157",
+      "timestamp": "2026-11-29T13:19:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.7,
+      "p99LatencyMs": 242,
+      "affectedUsers": 37,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #157",
+      "traceId": "4bf92f3577b34da6a3ce929d00000157",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:6"
+      ]
+    },
+    {
+      "id": "INC-1158",
+      "timestamp": "2026-11-29T14:26:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.8,
+      "p99LatencyMs": 243,
+      "affectedUsers": 38,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #158",
+      "traceId": "4bf92f3577b34da6a3ce929d00000158",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:6"
+      ]
+    },
+    {
+      "id": "INC-1159",
+      "timestamp": "2026-11-29T15:33:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.9,
+      "p99LatencyMs": 244,
+      "affectedUsers": 39,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #159",
+      "traceId": "4bf92f3577b34da6a3ce929d00000159",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:6"
+      ]
+    },
+    {
+      "id": "INC-1160",
+      "timestamp": "2026-11-29T16:40:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "acknowledged",
+      "errorRatePct": 1,
+      "p99LatencyMs": 245,
+      "affectedUsers": 0,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #160",
+      "traceId": "4bf92f3577b34da6a3ce929d00000160",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:6"
+      ]
+    },
+    {
+      "id": "INC-1161",
+      "timestamp": "2026-11-29T17:47:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 1.1,
+      "p99LatencyMs": 246,
+      "affectedUsers": 1,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #161",
+      "traceId": "4bf92f3577b34da6a3ce929d00000161",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:6"
+      ]
+    },
+    {
+      "id": "INC-1162",
+      "timestamp": "2026-11-29T18:54:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 1.2,
+      "p99LatencyMs": 247,
+      "affectedUsers": 2,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #162",
+      "traceId": "4bf92f3577b34da6a3ce929d00000162",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:6"
+      ]
+    },
+    {
+      "id": "INC-1163",
+      "timestamp": "2026-11-29T19:01:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 1.3,
+      "p99LatencyMs": 248,
+      "affectedUsers": 3,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #163",
+      "traceId": "4bf92f3577b34da6a3ce929d00000163",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:6"
+      ]
+    },
+    {
+      "id": "INC-1164",
+      "timestamp": "2026-11-29T20:08:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "acknowledged",
+      "errorRatePct": 1.4,
+      "p99LatencyMs": 249,
+      "affectedUsers": 4,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #164",
+      "traceId": "4bf92f3577b34da6a3ce929d00000164",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:6"
+      ]
+    },
+    {
+      "id": "INC-1165",
+      "timestamp": "2026-11-29T21:15:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0,
+      "p99LatencyMs": 250,
+      "affectedUsers": 5,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #165",
+      "traceId": "4bf92f3577b34da6a3ce929d00000165",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:6"
+      ]
+    },
+    {
+      "id": "INC-1166",
+      "timestamp": "2026-11-29T22:22:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.1,
+      "p99LatencyMs": 251,
+      "affectedUsers": 6,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #166",
+      "traceId": "4bf92f3577b34da6a3ce929d00000166",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:6"
+      ]
+    },
+    {
+      "id": "INC-1167",
+      "timestamp": "2026-11-29T23:29:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.2,
+      "p99LatencyMs": 252,
+      "affectedUsers": 7,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #167",
+      "traceId": "4bf92f3577b34da6a3ce929d00000167",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:6"
+      ]
+    },
+    {
+      "id": "INC-1168",
+      "timestamp": "2026-11-29T00:36:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "acknowledged",
+      "errorRatePct": 0.3,
+      "p99LatencyMs": 253,
+      "affectedUsers": 8,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #168",
+      "traceId": "4bf92f3577b34da6a3ce929d00000168",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:6"
+      ]
+    },
+    {
+      "id": "INC-1169",
+      "timestamp": "2026-11-29T01:43:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.4,
+      "p99LatencyMs": 254,
+      "affectedUsers": 9,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #169",
+      "traceId": "4bf92f3577b34da6a3ce929d00000169",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:6"
+      ]
+    },
+    {
+      "id": "INC-1170",
+      "timestamp": "2026-11-29T02:50:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.5,
+      "p99LatencyMs": 255,
+      "affectedUsers": 10,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #170",
+      "traceId": "4bf92f3577b34da6a3ce929d00000170",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:6"
+      ]
+    },
+    {
+      "id": "INC-1171",
+      "timestamp": "2026-11-29T03:57:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.6,
+      "p99LatencyMs": 256,
+      "affectedUsers": 11,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #171",
+      "traceId": "4bf92f3577b34da6a3ce929d00000171",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:6"
+      ]
+    },
+    {
+      "id": "INC-1172",
+      "timestamp": "2026-11-29T04:04:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "acknowledged",
+      "errorRatePct": 0.7,
+      "p99LatencyMs": 257,
+      "affectedUsers": 12,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #172",
+      "traceId": "4bf92f3577b34da6a3ce929d00000172",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:6"
+      ]
+    },
+    {
+      "id": "INC-1173",
+      "timestamp": "2026-11-29T05:11:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.8,
+      "p99LatencyMs": 258,
+      "affectedUsers": 13,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #173",
+      "traceId": "4bf92f3577b34da6a3ce929d00000173",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:6"
+      ]
+    },
+    {
+      "id": "INC-1174",
+      "timestamp": "2026-11-29T06:18:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.9,
+      "p99LatencyMs": 259,
+      "affectedUsers": 14,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #174",
+      "traceId": "4bf92f3577b34da6a3ce929d00000174",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:6"
+      ]
+    },
+    {
+      "id": "INC-1175",
+      "timestamp": "2026-11-29T07:25:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 1,
+      "p99LatencyMs": 260,
+      "affectedUsers": 15,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #175",
+      "traceId": "4bf92f3577b34da6a3ce929d00000175",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:7"
+      ]
+    },
+    {
+      "id": "INC-1176",
+      "timestamp": "2026-11-29T08:32:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "acknowledged",
+      "errorRatePct": 1.1,
+      "p99LatencyMs": 261,
+      "affectedUsers": 16,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #176",
+      "traceId": "4bf92f3577b34da6a3ce929d00000176",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:7"
+      ]
+    },
+    {
+      "id": "INC-1177",
+      "timestamp": "2026-11-29T09:39:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 1.2,
+      "p99LatencyMs": 262,
+      "affectedUsers": 17,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #177",
+      "traceId": "4bf92f3577b34da6a3ce929d00000177",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:7"
+      ]
+    },
+    {
+      "id": "INC-1178",
+      "timestamp": "2026-11-29T10:46:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 1.3,
+      "p99LatencyMs": 263,
+      "affectedUsers": 18,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #178",
+      "traceId": "4bf92f3577b34da6a3ce929d00000178",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:7"
+      ]
+    },
+    {
+      "id": "INC-1179",
+      "timestamp": "2026-11-29T11:53:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 1.4,
+      "p99LatencyMs": 264,
+      "affectedUsers": 19,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #179",
+      "traceId": "4bf92f3577b34da6a3ce929d00000179",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:7"
+      ]
+    },
+    {
+      "id": "INC-1180",
+      "timestamp": "2026-11-29T12:00:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "acknowledged",
+      "errorRatePct": 0,
+      "p99LatencyMs": 265,
+      "affectedUsers": 20,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #180",
+      "traceId": "4bf92f3577b34da6a3ce929d00000180",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:7"
+      ]
+    },
+    {
+      "id": "INC-1181",
+      "timestamp": "2026-11-29T13:07:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.1,
+      "p99LatencyMs": 266,
+      "affectedUsers": 21,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #181",
+      "traceId": "4bf92f3577b34da6a3ce929d00000181",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:7"
+      ]
+    },
+    {
+      "id": "INC-1182",
+      "timestamp": "2026-11-29T14:14:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.2,
+      "p99LatencyMs": 267,
+      "affectedUsers": 22,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #182",
+      "traceId": "4bf92f3577b34da6a3ce929d00000182",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:7"
+      ]
+    },
+    {
+      "id": "INC-1183",
+      "timestamp": "2026-11-29T15:21:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.3,
+      "p99LatencyMs": 268,
+      "affectedUsers": 23,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #183",
+      "traceId": "4bf92f3577b34da6a3ce929d00000183",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:7"
+      ]
+    },
+    {
+      "id": "INC-1184",
+      "timestamp": "2026-11-29T16:28:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "acknowledged",
+      "errorRatePct": 0.4,
+      "p99LatencyMs": 269,
+      "affectedUsers": 24,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #184",
+      "traceId": "4bf92f3577b34da6a3ce929d00000184",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:7"
+      ]
+    },
+    {
+      "id": "INC-1185",
+      "timestamp": "2026-11-29T17:35:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.5,
+      "p99LatencyMs": 270,
+      "affectedUsers": 25,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #185",
+      "traceId": "4bf92f3577b34da6a3ce929d00000185",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:7"
+      ]
+    },
+    {
+      "id": "INC-1186",
+      "timestamp": "2026-11-29T18:42:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.6,
+      "p99LatencyMs": 271,
+      "affectedUsers": 26,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #186",
+      "traceId": "4bf92f3577b34da6a3ce929d00000186",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:7"
+      ]
+    },
+    {
+      "id": "INC-1187",
+      "timestamp": "2026-11-29T19:49:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.7,
+      "p99LatencyMs": 272,
+      "affectedUsers": 27,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #187",
+      "traceId": "4bf92f3577b34da6a3ce929d00000187",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:7"
+      ]
+    },
+    {
+      "id": "INC-1188",
+      "timestamp": "2026-11-29T20:56:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P0",
+      "status": "triggered",
+      "errorRatePct": 18.4,
+      "p99LatencyMs": 2964,
+      "affectedUsers": 3268,
+      "message": "Upstream connection pool exhausted on auth-gateway (ap-northeast-1); circuit breaker tripped after 3 consecutive timeouts",
+      "traceId": "4bf92f3577b34da6a3ce929d00000188",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p0",
+        "batch:7"
+      ]
+    },
+    {
+      "id": "INC-1189",
+      "timestamp": "2026-11-29T21:03:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.9,
+      "p99LatencyMs": 274,
+      "affectedUsers": 29,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #189",
+      "traceId": "4bf92f3577b34da6a3ce929d00000189",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:7"
+      ]
+    },
+    {
+      "id": "INC-1190",
+      "timestamp": "2026-11-29T22:10:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 1,
+      "p99LatencyMs": 85,
+      "affectedUsers": 30,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #190",
+      "traceId": "4bf92f3577b34da6a3ce929d00000190",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:7"
+      ]
+    },
+    {
+      "id": "INC-1191",
+      "timestamp": "2026-11-29T23:17:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 1.1,
+      "p99LatencyMs": 86,
+      "affectedUsers": 31,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #191",
+      "traceId": "4bf92f3577b34da6a3ce929d00000191",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:7"
+      ]
+    },
+    {
+      "id": "INC-1192",
+      "timestamp": "2026-11-29T00:24:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "acknowledged",
+      "errorRatePct": 1.2,
+      "p99LatencyMs": 87,
+      "affectedUsers": 32,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #192",
+      "traceId": "4bf92f3577b34da6a3ce929d00000192",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:7"
+      ]
+    },
+    {
+      "id": "INC-1193",
+      "timestamp": "2026-11-29T01:31:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 1.3,
+      "p99LatencyMs": 88,
+      "affectedUsers": 33,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #193",
+      "traceId": "4bf92f3577b34da6a3ce929d00000193",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:7"
+      ]
+    },
+    {
+      "id": "INC-1194",
+      "timestamp": "2026-11-29T02:38:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 1.4,
+      "p99LatencyMs": 89,
+      "affectedUsers": 34,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #194",
+      "traceId": "4bf92f3577b34da6a3ce929d00000194",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:7"
+      ]
+    },
+    {
+      "id": "INC-1195",
+      "timestamp": "2026-11-29T03:45:00Z",
+      "service": "search-indexer",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0,
+      "p99LatencyMs": 90,
+      "affectedUsers": 35,
+      "message": "Routine transient retry observed on search-indexer (us-east-1) during rolling deploy batch #195",
+      "traceId": "4bf92f3577b34da6a3ce929d00000195",
+      "tags": [
+        "svc:search-indexer",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:7"
+      ]
+    },
+    {
+      "id": "INC-1196",
+      "timestamp": "2026-11-29T04:52:00Z",
+      "service": "ledger-worker",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "acknowledged",
+      "errorRatePct": 0.1,
+      "p99LatencyMs": 91,
+      "affectedUsers": 36,
+      "message": "Routine transient retry observed on ledger-worker (eu-west-1) during rolling deploy batch #196",
+      "traceId": "4bf92f3577b34da6a3ce929d00000196",
+      "tags": [
+        "svc:ledger-worker",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:7"
+      ]
+    },
+    {
+      "id": "INC-1197",
+      "timestamp": "2026-11-29T05:59:00Z",
+      "service": "webhooks-relay",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "resolved",
+      "errorRatePct": 0.2,
+      "p99LatencyMs": 92,
+      "affectedUsers": 37,
+      "message": "Routine transient retry observed on webhooks-relay (ap-northeast-1) during rolling deploy batch #197",
+      "traceId": "4bf92f3577b34da6a3ce929d00000197",
+      "tags": [
+        "svc:webhooks-relay",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:7"
+      ]
+    },
+    {
+      "id": "INC-1198",
+      "timestamp": "2026-11-29T06:06:00Z",
+      "service": "checkout-api",
+      "region": "us-east-1",
+      "severity": "P1",
+      "status": "resolved",
+      "errorRatePct": 0.3,
+      "p99LatencyMs": 93,
+      "affectedUsers": 38,
+      "message": "Routine transient retry observed on checkout-api (us-east-1) during rolling deploy batch #198",
+      "traceId": "4bf92f3577b34da6a3ce929d00000198",
+      "tags": [
+        "svc:checkout-api",
+        "region:us-east-1",
+        "sev:p1",
+        "batch:7"
+      ]
+    },
+    {
+      "id": "INC-1199",
+      "timestamp": "2026-11-29T07:13:00Z",
+      "service": "payments-api",
+      "region": "eu-west-1",
+      "severity": "P2",
+      "status": "resolved",
+      "errorRatePct": 0.4,
+      "p99LatencyMs": 94,
+      "affectedUsers": 39,
+      "message": "Routine transient retry observed on payments-api (eu-west-1) during rolling deploy batch #199",
+      "traceId": "4bf92f3577b34da6a3ce929d00000199",
+      "tags": [
+        "svc:payments-api",
+        "region:eu-west-1",
+        "sev:p2",
+        "batch:7"
+      ]
+    },
+    {
+      "id": "INC-1200",
+      "timestamp": "2026-11-29T08:20:00Z",
+      "service": "auth-gateway",
+      "region": "ap-northeast-1",
+      "severity": "P3",
+      "status": "acknowledged",
+      "errorRatePct": 0.5,
+      "p99LatencyMs": 95,
+      "affectedUsers": 0,
+      "message": "Routine transient retry observed on auth-gateway (ap-northeast-1) during rolling deploy batch #200",
+      "traceId": "4bf92f3577b34da6a3ce929d00000200",
+      "tags": [
+        "svc:auth-gateway",
+        "region:ap-northeast-1",
+        "sev:p3",
+        "batch:8"
+      ]
+    }
+  ]
+}

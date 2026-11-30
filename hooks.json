@@ -1,0 +1,23 @@
+{
+  "antigravity-code-mode-lifecycle": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "sh ./bin/acm-node ./hooks/session-start.mjs",
+        "timeout": 5
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": ".*cm_execute",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh ./bin/acm-node ./hooks/pre-tool-use.mjs",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "code-mode": {
+      "command": "sh",
+      "args": [
+        "${PLUGIN_ROOT}/bin/acm-node",
+        "${PLUGIN_ROOT}/dist/mcp-server.mjs",
+        "--data-dir=${PLUGIN_DATA}"
+      ],
+      "env": {
+        "ACM_PLUGIN_ROOT": "${PLUGIN_ROOT}",
+        "ACM_PLUGIN_DATA": "${PLUGIN_DATA}",
+        "ACM_DATA_DIR": "${PLUGIN_DATA}"
+      }
+    }
+  }
+}

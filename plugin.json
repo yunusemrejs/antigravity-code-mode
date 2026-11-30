@@ -1,0 +1,18 @@
+{
+  "name": "antigravity-code-mode",
+  "displayName": "Antigravity Code Mode",
+  "version": "1.0.0",
+  "description": "Antigravity-exclusive Code Mode MCP gateway with a QuickJS-NG WASM sandbox, 0ms BM25 .d.ts indexer, policy-brokered workspace SDK, off-context $ref spill buffer, and live aux_pane Inspector.",
+  "author": {
+    "name": "Emre Kara",
+    "url": "https://yunusemrejs.github.io"
+  },
+  "homepage": "https://yunusemrejs.github.io/antigravity-code-mode/",
+  "repository": "https://github.com/yunusemrejs/antigravity-code-mode",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open the Code Mode Inspector to view live token savings, call DAGs, and policy audit logs",
+    "Search indexed MCP and workspace tools with cm_search and audit multi-file TODOs in one cm_execute turn",
+    "Run a read-only Code Mode health check and verify indexed MCP servers and sandbox readiness"
+  ]
+}

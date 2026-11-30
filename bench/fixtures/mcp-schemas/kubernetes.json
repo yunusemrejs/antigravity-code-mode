@@ -1,0 +1,151 @@
+{
+  "server": "kubernetes",
+  "description": "Kubernetes cluster diagnostics, pod logs, rollout inspection, and workload management MCP server",
+  "tools": [
+    {
+      "name": "list_namespaces",
+      "description": "List namespaces in the active Kubernetes context with status and labels.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "label_selector": { "type": "string", "description": "Optional Kubernetes label selector" }
+        }
+      }
+    },
+    {
+      "name": "list_pods",
+      "description": "List pods in a namespace with phase, restart counts, node name, and readiness.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "namespace": { "type": "string", "description": "Kubernetes namespace" },
+          "label_selector": { "type": "string", "description": "Pod label selector e.g. app=api" },
+          "field_selector": { "type": "string", "description": "Field selector e.g. status.phase!=Running" }
+        },
+        "required": ["namespace"]
+      }
+    },
+    {
+      "name": "get_pod_logs",
+      "description": "Stream recent container logs from a pod, optionally from the previous terminated instance.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "namespace": { "type": "string", "description": "Kubernetes namespace" },
+          "pod": { "type": "string", "description": "Pod name" },
+          "container": { "type": "string", "description": "Container name for multi-container pods" },
+          "tail_lines": { "type": "number", "description": "Number of trailing lines to fetch" },
+          "previous": { "type": "boolean", "description": "Fetch logs from previously crashed container" }
+        },
+        "required": ["namespace", "pod"]
+      }
+    },
+    {
+      "name": "describe_pod",
+      "description": "Inspect container specs, probes, resource requests/limits, conditions, and events for a pod.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "namespace": { "type": "string", "description": "Kubernetes namespace" },
+          "pod": { "type": "string", "description": "Pod name" }
+        },
+        "required": ["namespace", "pod"]
+      }
+    },
+    {
+      "name": "list_deployments",
+      "description": "List Deployments with desired, updated, ready, and available replica counts.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "namespace": { "type": "string", "description": "Kubernetes namespace" },
+          "label_selector": { "type": "string", "description": "Label selector" }
+        },
+        "required": ["namespace"]
+      }
+    },
+    {
+      "name": "get_rollout_status",
+      "description": "Check rollout progression and revision history for a Deployment or StatefulSet.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "namespace": { "type": "string", "description": "Kubernetes namespace" },
+          "kind": { "type": "string", "enum": ["Deployment", "StatefulSet", "DaemonSet"], "description": "Workload kind" },
+          "name": { "type": "string", "description": "Workload name" }
+        },
+        "required": ["namespace", "name"]
+      }
+    },
+    {
+      "name": "list_events",
+      "description": "List cluster Warning and Normal events sorted by last timestamp.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "namespace": { "type": "string", "description": "Kubernetes namespace" },
+          "type": { "type": "string", "enum": ["Warning", "Normal", "All"], "description": "Event type filter" },
+          "involved_object": { "type": "string", "description": "Filter by object name" }
+        },
+        "required": ["namespace"]
+      }
+    },
+    {
+      "name": "get_node_metrics",
+      "description": "Fetch CPU and memory utilization across cluster nodes.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "node_pool": { "type": "string", "description": "Optional node pool label filter" }
+        }
+      }
+    },
+    {
+      "name": "list_services",
+      "description": "List Kubernetes Services, cluster IPs, ports, and endpoint readiness.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "namespace": { "type": "string", "description": "Kubernetes namespace" }
+        },
+        "required": ["namespace"]
+      }
+    },
+    {
+      "name": "list_ingresses",
+      "description": "List Ingress routes, TLS certificates, and backend service targets.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "namespace": { "type": "string", "description": "Kubernetes namespace" }
+        },
+        "required": ["namespace"]
+      }
+    },
+    {
+      "name": "get_hpa_status",
+      "description": "Inspect HorizontalPodAutoscaler targets, current metrics, and scaling bounds.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "namespace": { "type": "string", "description": "Kubernetes namespace" },
+          "name": { "type": "string", "description": "Optional HPA name" }
+        },
+        "required": ["namespace"]
+      }
+    },
+    {
+      "name": "scale_deployment",
+      "description": "Scale a Deployment replica count (mutating operation requiring readwrite mode).",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "namespace": { "type": "string", "description": "Kubernetes namespace" },
+          "name": { "type": "string", "description": "Deployment name" },
+          "replicas": { "type": "number", "description": "Desired replica count" }
+        },
+        "required": ["namespace", "name", "replicas"]
+      }
+    }
+  ]
+}

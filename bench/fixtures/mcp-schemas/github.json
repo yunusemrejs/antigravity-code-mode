@@ -1,0 +1,207 @@
+{
+  "server": "github",
+  "description": "GitHub repository, pull request, issue, code search, and workflow automation MCP server",
+  "tools": [
+    {
+      "name": "search_code",
+      "description": "Search source code across GitHub repositories using GitHub code search syntax.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": { "type": "string", "description": "GitHub code search query including repo:, path:, or language: qualifiers" },
+          "per_page": { "type": "number", "description": "Results per page (1-100)" },
+          "page": { "type": "number", "description": "Page number for pagination" }
+        },
+        "required": ["query"]
+      }
+    },
+    {
+      "name": "list_pull_requests",
+      "description": "List pull requests in a repository filtered by state, base branch, head branch, and sort order.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "owner": { "type": "string", "description": "Repository owner username or organization" },
+          "repo": { "type": "string", "description": "Repository name" },
+          "state": { "type": "string", "enum": ["open", "closed", "all"], "description": "Pull request state filter" },
+          "base": { "type": "string", "description": "Target base branch name" },
+          "per_page": { "type": "number", "description": "Maximum pull requests to return" }
+        },
+        "required": ["owner", "repo"]
+      }
+    },
+    {
+      "name": "get_pull_request_diff",
+      "description": "Fetch the unified diff and changed file metadata for a specific pull request.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "owner": { "type": "string", "description": "Repository owner" },
+          "repo": { "type": "string", "description": "Repository name" },
+          "pull_number": { "type": "number", "description": "Pull request number" },
+          "include_patches": { "type": "boolean", "description": "Include patch hunks for each changed file" }
+        },
+        "required": ["owner", "repo", "pull_number"]
+      }
+    },
+    {
+      "name": "create_pull_request_review",
+      "description": "Submit an approval, comment, or request-changes review on a pull request.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "owner": { "type": "string", "description": "Repository owner" },
+          "repo": { "type": "string", "description": "Repository name" },
+          "pull_number": { "type": "number", "description": "Pull request number" },
+          "event": { "type": "string", "enum": ["APPROVE", "REQUEST_CHANGES", "COMMENT"], "description": "Review action" },
+          "body": { "type": "string", "description": "Top-level review summary body" }
+        },
+        "required": ["owner", "repo", "pull_number", "event"]
+      }
+    },
+    {
+      "name": "list_issues",
+      "description": "List issues in a GitHub repository with label, milestone, assignee, and state filters.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "owner": { "type": "string", "description": "Repository owner" },
+          "repo": { "type": "string", "description": "Repository name" },
+          "state": { "type": "string", "enum": ["open", "closed", "all"], "description": "Issue state" },
+          "labels": { "type": "array", "items": { "type": "string" }, "description": "Label names to match" },
+          "since": { "type": "string", "description": "ISO 8601 timestamp lower bound" }
+        },
+        "required": ["owner", "repo"]
+      }
+    },
+    {
+      "name": "create_issue",
+      "description": "Create a new GitHub issue with title, markdown body, labels, and assignees.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "owner": { "type": "string", "description": "Repository owner" },
+          "repo": { "type": "string", "description": "Repository name" },
+          "title": { "type": "string", "description": "Issue title" },
+          "body": { "type": "string", "description": "Issue description in GitHub Flavored Markdown" },
+          "labels": { "type": "array", "items": { "type": "string" }, "description": "Labels to apply" },
+          "assignees": { "type": "array", "items": { "type": "string" }, "description": "Usernames to assign" }
+        },
+        "required": ["owner", "repo", "title"]
+      }
+    },
+    {
+      "name": "add_issue_comment",
+      "description": "Post a markdown comment on an existing GitHub issue or pull request thread.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "owner": { "type": "string", "description": "Repository owner" },
+          "repo": { "type": "string", "description": "Repository name" },
+          "issue_number": { "type": "number", "description": "Issue or PR number" },
+          "body": { "type": "string", "description": "Comment body" }
+        },
+        "required": ["owner", "repo", "issue_number", "body"]
+      }
+    },
+    {
+      "name": "get_file_contents",
+      "description": "Read a file or directory listing from a GitHub repository at a given commit SHA, branch, or tag.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "owner": { "type": "string", "description": "Repository owner" },
+          "repo": { "type": "string", "description": "Repository name" },
+          "path": { "type": "string", "description": "Path inside repository" },
+          "ref": { "type": "string", "description": "Branch, tag, or commit SHA" }
+        },
+        "required": ["owner", "repo", "path"]
+      }
+    },
+    {
+      "name": "list_commits",
+      "description": "List commits on a branch or path with author and timestamp filters.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "owner": { "type": "string", "description": "Repository owner" },
+          "repo": { "type": "string", "description": "Repository name" },
+          "sha": { "type": "string", "description": "Branch name or starting commit SHA" },
+          "path": { "type": "string", "description": "Only commits touching this path" },
+          "per_page": { "type": "number", "description": "Max commits to return" }
+        },
+        "required": ["owner", "repo"]
+      }
+    },
+    {
+      "name": "list_workflow_runs",
+      "description": "Inspect GitHub Actions workflow runs and check statuses for CI triage.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "owner": { "type": "string", "description": "Repository owner" },
+          "repo": { "type": "string", "description": "Repository name" },
+          "branch": { "type": "string", "description": "Branch name filter" },
+          "status": { "type": "string", "enum": ["queued", "in_progress", "completed", "failure", "success"], "description": "Run status" }
+        },
+        "required": ["owner", "repo"]
+      }
+    },
+    {
+      "name": "get_workflow_run_logs",
+      "description": "Retrieve job step logs for a failed GitHub Actions workflow run.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "owner": { "type": "string", "description": "Repository owner" },
+          "repo": { "type": "string", "description": "Repository name" },
+          "run_id": { "type": "number", "description": "Workflow run numeric ID" },
+          "failed_only": { "type": "boolean", "description": "Only return failing job logs" }
+        },
+        "required": ["owner", "repo", "run_id"]
+      }
+    },
+    {
+      "name": "list_releases",
+      "description": "List published GitHub releases with tag names, assets, and release notes.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "owner": { "type": "string", "description": "Repository owner" },
+          "repo": { "type": "string", "description": "Repository name" },
+          "per_page": { "type": "number", "description": "Number of releases to fetch" }
+        },
+        "required": ["owner", "repo"]
+      }
+    },
+    {
+      "name": "list_security_alerts",
+      "description": "List Dependabot and code scanning security alerts for a repository.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "owner": { "type": "string", "description": "Repository owner" },
+          "repo": { "type": "string", "description": "Repository name" },
+          "severity": { "type": "string", "enum": ["low", "medium", "high", "critical"], "description": "Minimum severity" },
+          "state": { "type": "string", "enum": ["open", "dismissed", "fixed"], "description": "Alert state" }
+        },
+        "required": ["owner", "repo"]
+      }
+    },
+    {
+      "name": "merge_pull_request",
+      "description": "Merge an approved pull request using merge, squash, or rebase strategy.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "owner": { "type": "string", "description": "Repository owner" },
+          "repo": { "type": "string", "description": "Repository name" },
+          "pull_number": { "type": "number", "description": "Pull request number" },
+          "merge_method": { "type": "string", "enum": ["merge", "squash", "rebase"], "description": "Merge strategy" },
+          "commit_title": { "type": "string", "description": "Optional merge commit title" }
+        },
+        "required": ["owner", "repo", "pull_number"]
+      }
+    }
+  ]
+}

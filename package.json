@@ -1,0 +1,95 @@
+{
+  "name": "antigravity-code-mode",
+  "version": "1.0.0",
+  "description": "Antigravity-exclusive Code Mode MCP gateway — QuickJS-NG WASM sandbox, 0ms BM25 .d.ts indexer, policy-brokered workspace SDK, and live aux_pane Inspector.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "antigravity-code-mode": "bin/cli.mjs",
+    "acm": "bin/cli.mjs"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "test:sandbox": "node --test test/sandbox-escape.test.mjs test/policy-jail.test.mjs",
+    "validate": "node scripts/validate-plugin.mjs",
+    "bench": "node bench/run-bench.mjs",
+    "pack:check": "npm pack --dry-run"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@jitl/quickjs-ng-wasmfile-release-sync": "^0.32.0",
+    "@modelcontextprotocol/ext-apps": "^2.0.4",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "esbuild": "^0.28.2",
+    "quickjs-emscripten-core": "^0.32.0",
+    "sucrase": "^3.35.1"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "files": [
+    "bin/",
+    "dist/",
+    "hooks/",
+    "hooks.json",
+    "mcp_config.json",
+    "plugin.json",
+    "rules/",
+    "agents/",
+    "skills/",
+    "ui/",
+    "assets/",
+    "scripts/install.sh",
+    "docs/",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "CITATION.cff",
+    "CHANGELOG.md",
+    "llms.txt",
+    "llms-full.txt"
+  ],
+  "keywords": [
+    "antigravity",
+    "antigravity-plugin",
+    "code-mode",
+    "claude-code",
+    "claude-code-mode",
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "mcp-gateway",
+    "mcp-app",
+    "codemode",
+    "programmatic-tool-calling",
+    "quickjs",
+    "wasm-sandbox",
+    "ai-agent",
+    "agent-skills",
+    "token-optimization",
+    "context-engineering",
+    "tool-search",
+    "bm25",
+    "gemini",
+    "developer-tools",
+    "cli",
+    "sandbox"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Emre Kara",
+    "url": "https://yunusemrejs.github.io"
+  },
+  "homepage": "https://yunusemrejs.github.io/antigravity-code-mode/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yunusemrejs/antigravity-code-mode.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yunusemrejs/antigravity-code-mode/issues"
+  }
+}
