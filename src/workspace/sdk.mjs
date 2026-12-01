@@ -1211,13 +1211,13 @@ export function createWorkspaceSdk(options) {
       const realRoot = decision.realRoot || canonicalizeWorkspaceRoot(workspaceRoot);
 
       const ignoreCase = Boolean(args.ignoreCase);
+      const patternStats = assertSafeRegexPattern(args.pattern, { ignoreCase });
       let regex;
       try {
         regex = new RegExp(args.pattern, ignoreCase ? "i" : "");
       } catch (err) {
         throw new WorkspaceSdkError("ERR_INVALID_REGEX", `Invalid regex pattern: ${err?.message || String(err)}`);
       }
-      const patternStats = assertSafeRegexPattern(args.pattern, { ignoreCase });
 
       let st;
       try {

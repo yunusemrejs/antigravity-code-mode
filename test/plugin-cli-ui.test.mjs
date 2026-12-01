@@ -67,7 +67,7 @@ describe("M3: Build, Plugin Manifests, CLI, Hooks & Inspector UI", () => {
     assert.ok(Array.isArray(parsed.checks) && parsed.checks.length >= 10);
   });
 
-  it("bin/acm-node passes sh -n, resolves Node >=20, writes .node-bin-cache, and runs fast-path", (t) => {
+  it("bin/acm-node passes sh -n, resolves Node >=20, writes .node-bin-cache, and runs fast-path", { skip: process.platform === "win32" }, (t) => {
     const tmp = makeTmpHome();
     t.after(() => tmp.cleanup());
 
